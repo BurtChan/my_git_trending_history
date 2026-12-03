@@ -83,9 +83,9 @@ Continual Learning 插件基于对话记录对 AGENTS.md 进行增量式记忆�
 
 | 指标 | 数值 |
 |------|------|
-| **总 Stars** | 20,746 |
-| **总 Forks** | 2,458 |
-| **今日新增 Stars** | 751 |
+| **总 Stars** | 21,254 |
+| **总 Forks** | 2,521 |
+| **今日新增 Stars** | 508 |
 | **许可证** | MIT |
 | **主要语言** | TypeScript |
 
@@ -448,7 +448,7 @@ Cursor Plugins 仓库是 Cursor AI 编辑器插件生态的核心基础设施，
 ---
 
 *数据来源：GitHub 仓库 (cursor/plugins)*
-*首次分析：2026 年 5 月 | 最近更新：2026 年 12 月 1 日*
+*首次分析：2026 年 5 月 | 最近更新：2026 年 12 月 3 日*
 
 
 ---
@@ -569,3 +569,23 @@ Cursor Plugins 仓库是 Cursor AI 编辑器插件生态的核心基础设施，
 1. Stars 19,995 → 20,746（+751），突破 2 万里程碑
 2. Shopback / Ploid 插件上新，插件生态持续扩容
 3. Forks 2,233 → 2,458（+225）；Open Issues 711 → 733
+
+---
+
+### 更新 25 — 2026 年 12 月 3 日（时隔两天再次登上 Trending）
+
+**更新原因**：项目再次登上 GitHub Trending 榜单，总 Stars 从 20,746 增至 21,254（+508，API 精确数据）。
+
+**最新动态**：插件目录持续上新与重组：12 月 2 日新增 Apero 插件（#1410），同时对 Salesforce 相关插件进行梳理——third_party/salesforce 先后更名为 Salesforce (Custom)（#1411）与 Bring Your Own Salesforce（#1407），12 月 3 日移除 third_party/salesforce-headless-360（#1408），为官方 Salesforce 仓库接管让路。Forks 2,458 → 2,521（+63），Open Issues 733 → 747（API 口径）。
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|------|----------|----------|------|
+| 总 Stars | 20,746 | 21,254 | +508 |
+| 总 Forks | 2,458 | 2,521 | +63 |
+| 今日新增 | 508 | 508 | — |
+
+**核心变化概要**：
+1. Stars 20,746 → 21,254（+508），时隔两天重回榜单
+2. Apero 插件上新；Salesforce 系列插件重组并移除 headless-360
+3. Forks 2,458 → 2,521（+63）；Open Issues 733 → 747
+
