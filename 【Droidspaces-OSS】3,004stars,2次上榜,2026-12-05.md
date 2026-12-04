@@ -19,7 +19,7 @@ Droidspaces 是一个可以在 **root 过的 Android 手机**或 **Linux PC** �
 
 与常见方案的定位区别是 README 中最醒目的一句话：**"不是 chroot，不是 PRoot，不是虚拟机"**——没有模拟层和虚拟化开销，程序以原生速度运行。整个后端是一个约 450 KB 的静态二进制，Android App 驱动该二进制，用户全程不需要碰终端就能上手。
 
-项目由斯里兰卡开发者 ravindu644 主导开发，2026 年 2 月创建，约 10 个月内累积 2,900+ Stars，已形成 App + CLI + 文档站 + Telegram 社区的完整形态，是 Android "真 Linux" 赛道中工程化程度最高的项目之一。
+项目由斯里兰卡开发者 ravindu644 主导开发，2026 年 2 月创建，约 10 个月内累积 3,000+ Stars，已形成 App + CLI + 文档站 + Telegram 社区的完整形态，是 Android "真 Linux" 赛道中工程化程度最高的项目之一。
 
 ---
 
@@ -88,8 +88,8 @@ Droidspaces 是一个可以在 **root 过的 Android 手机**或 **Linux PC** �
 
 | 指标 | 数值 |
 |------|------|
-| **总 Stars** | 2,901 |
-| **总 Forks** | 312 |
+| **总 Stars** | 3,004 |
+| **总 Forks** | 327 |
 | **Open Issues** | 5 |
 | **Watchers/订阅者** | 15 |
 | **贡献者** | 64（核心作者 ravindu644 贡献 1,390 commits） |
@@ -99,7 +99,7 @@ Droidspaces 是一个可以在 **root 过的 Android 手机**或 **Linux PC** �
 | **主要语言** | Kotlin / C |
 | **Topics** | android, containerization, docker, kernelsu, lxc, namespaces, rooting |
 
-增长节奏：2026 年 2 月创建，10 个月到 2,900+ Stars，平均月增约 300；12 月 4 日首次登上 GitHub Trending。对一个依赖"root + 自编内核"高门槛的极客项目而言，这个增速反映出 Android 真 Linux 需求的真实体量。
+增长节奏：2026 年 2 月创建，10 个月到 3,000+ Stars，平均月增约 300；12 月 4 日首次登上 GitHub Trending。对一个依赖"root + 自编内核"高门槛的极客项目而言，这个增速反映出 Android 真 Linux 需求的真实体量。
 
 ---
 
@@ -114,8 +114,32 @@ Droidspaces 是一个可以在 **root 过的 Android 手机**或 **Linux PC** �
 
 ## 总结
 
-Droidspaces 是 Android "真 Linux" 方向目前完成度最高的开源实现：以约 450 KB 的 C 静态二进制实现类 LXC 容器运行时，用 Kotlin App 把复杂的容器操作封装成点按式体验，再以详尽的内核配置文档和社区机型清单正面化解了 Android 容器化最大的生态障碍。它的差异化清晰——原生速度、真 init、可常驻、可嵌套 Docker——避开了 Termux（非完整系统）和 QEMU 虚拟机（性能损耗）两端的局限。2,900 Stars、64 位贡献者、完善的文档站与翻译体系，说明它已从小型个人项目成长为有真实社区的基础设施类工具。对想把 Android 设备当作真正 Linux 机器使用的用户，这是当前最值得关注的项目；GPL-3.0 + 开放内核指南的组合，也为整个 Android 容器生态提供了可复用的参考实现。
+Droidspaces 是 Android "真 Linux" 方向目前完成度最高的开源实现：以约 450 KB 的 C 静态二进制实现类 LXC 容器运行时，用 Kotlin App 把复杂的容器操作封装成点按式体验，再以详尽的内核配置文档和社区机型清单正面化解了 Android 容器化最大的生态障碍。它的差异化清晰——原生速度、真 init、可常驻、可嵌套 Docker——避开了 Termux（非完整系统）和 QEMU 虚拟机（性能损耗）两端的局限。3,004 Stars、64 位贡献者、完善的文档站与翻译体系，说明它已从小型个人项目成长为有真实社区的基础设施类工具。对想把 Android 设备当作真正 Linux 机器使用的用户，这是当前最值得关注的项目；GPL-3.0 + 开放内核指南的组合，也为整个 Android 容器生态提供了可复用的参考实现。
+
+## 📋 更新记录
+
+### 更新 1 — 2026年12月5日
+
+**更新原因**：时隔一天再次登上 Trending（第 2 次上榜），单日 +104 Stars，运行时安全修复密集合并。
+
+**最新动态**：
+- 安全修复：SELinux 在切换过状态后才回切 enforcing 模式，避免过早强制带来的启动问题；
+- 修复 argv[0] 被截断进 64 字节 prog_name 的问题，进程名完整性提升；
+- 网关桥接默认值与 list 模式帮助文本修正、-E 环境文件跨启动保留、机型清单文档重组为可搜索列表。
+
+**最新 Star 数据**：
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|------|----------|----------|------|
+| 总 Stars | 2,901 | 3,004 | +103 |
+| 总 Forks | 312 | 327 | +15 |
+| Open Issues | 5 | 5 | +0 |
+
+**核心变化概要**：
+1. Stars 2,901 → 3,004（+103），突破 3,000 里程碑，连续第二日登上 Trending；
+2. SELinux enforcing 回切时机修复，容器运行时安全性增强；
+3. 机型清单文档重组为可搜索列表，降低「root + 自编内核」高门槛的入门成本。
 
 ---
 
-*数据来源：GitHub 仓库 (ravindu644/Droidspaces-OSS) 及 README，分析日期 2026年12月4日*
+*数据来源：GitHub 仓库 (ravindu644/Droidspaces-OSS) 及 README，分析日期 2026年12月4日 | 最近更新：2026年12月5日*
