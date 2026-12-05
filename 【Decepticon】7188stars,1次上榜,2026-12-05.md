@@ -1,0 +1,103 @@
+# Decepticon 项目分析
+
+## 项目名称
+**Decepticon** — 自主红队攻击 Agent（Autonomous Red Team Agent）
+- **GitHub**: [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+- **许可证**: Apache-2.0
+- **官网**: https://decepticon.red
+
+---
+
+## 项目概述
+
+Decepticon 是一个面向专业渗透测试场景的自主红队 Agent 平台，由 BitterSecurity 团队开发。与市面上大量「跑一遍 nmap 然后生成报告」的 AI 安全演示工具不同，Decepticon 的定位是执行真实攻击链（kill chain）：从侦察、漏洞利用、权限提升、横向移动到 C2 持久化，模拟真实攻击者的决策路径而非扫描器的清单式检查。
+
+项目最引人注目的是其基准测试成绩：在 XBOW validation-benchmarks 上以 102/104（98.08%）的通过率完成全部三档难度挑战，Easy 档 45/45 全对、Hard 档 7/8。这个数字背后是一套完整的多 Agent 工程架构，而非单次提示词调用。
+
+项目采用「进攻服务防御」（Offense serves Defense）的理念，计划中的 Offensive Vaccine 循环将把攻击发现转化为防御改进，形成 attack → defend → verify 闭环。商业模式上采取开源 CLI + 托管云（Decepticon Cloud）的双轨策略，可直接在 app.decepticon.red 浏览器中使用而无需本地 Docker 部署。
+
+---
+
+## 核心功能
+
+| 功能 | 说明 |
+|------|------|
+| 16 个专家 Agent | 按 kill chain 阶段组织（编排/侦察/利用/后渗透/漏洞研究/领域专家），每个目标使用全新上下文窗口，避免噪声累积 |
+| 真实交互式 Shell | 所有命令运行在持久 tmux 会话中，自动检测提示符——msfconsole、sliver-client、evil-winrm 等交互式工具可被 Agent 无缝驱动 |
+| 双网络沙箱隔离 | 管理平面（LiteLLM/PostgreSQL/Skillogy/LangGraph）与 Kali Linux 沙箱平面（sandbox-net）物理隔离，LangGraph 通过 Docker socket 驱动沙箱 |
+| Neo4j 知识图谱 | 双宿主网络设计，Agent 从沙箱内部持续将发现写入图谱，构建攻击链知识库 |
+| 动态容器编排 | BloodHound CE、Sliver C2、REA/Ghidra 等专业工作负载按需由编排器 `ops_start()` 拉起，不用时关闭 |
+| Plan 模式 | 可选的规划阶段，含七份规划文档与只读 RoE（交战规则），执行编排器持有 OPPLAN |
+| MCP 集成 | 可注册为 Claude Code / Codex 的 MCP server，把红队能力带入编码 Agent |
+| Blue Cell 防御监控 | 本地防御侧传感器（Caddy + Fluent Bit 日志采集），支持红蓝对抗演练 |
+
+---
+
+## 技术栈
+
+| 组件 | 技术 |
+|------|------|
+| Agent 编排 | LangGraph + Deep Agents（LangChain） |
+| 模型网关 | LiteLLM（多 Provider 路由与 fallback 链） |
+| 持久化 | PostgreSQL + Neo4j（知识图谱） |
+| 沙箱 | Kali Linux Docker 容器 + 独立 sandbox-net 网络 |
+| C2 / 渗透工具 | Sliver C2、BloodHound CE、REA/Ghidra（按需拉起） |
+| 浏览器自动化 | Playwright |
+| CLI 界面 | Ink / Bubble Tea / Huh（交互式终端渲染） |
+| 语言 | Python（pip 安装 SDK：`pip install decepticon`） |
+
+---
+
+## 项目亮点
+
+### 真实攻击链而非检查清单
+Decepticon 读取 OPPLAN 后按目标推进，路径自适应——随时切换（pivot）、调整、串联技术。执行时每个目标分配全新上下文窗口，由 16 个专家 Agent 在编排器调度下接力完成，模拟真实红队的分工协作。
+
+### 分层模型配置（eco/max/test）
+基于凭证感知的 fallback 链：eco 档按 Agent 角色分级配置模型（编排/利用/分析用 HIGH，侦察用 LOW），max 档全 HIGH 用于高价值目标，test 档全 LOW 用于开发。支持 Anthropic、OpenAI、Gemini、DeepSeek、Ollama 本地等 10 个 Provider，还支持 Claude Max、ChatGPT Plus 等订阅 OAuth 登录。
+
+### 98.08% XBOW 基准通过率
+在 XBOW 官方验证基准上 102/104，且公开了逐题索引、攻击类型矩阵与 LangSmith 追踪记录，并与 Strix、PentestGPT、MAPTA、Cyber-AutoAgent 等竞品做了详细对比。基准可复现、结果可审计，这在 AI 安全工具领域相当少见。
+
+### 完整的工程化外围
+一键安装脚本（`curl -fsSL https://decepticon.red/install | bash`）、交互式 onboard 向导、slash 命令 CLI、会话保存与恢复、MCP server 模式、PyPI SDK——从 demo 到可日常运维的产品完成度很高。
+
+---
+
+## 应用场景
+
+### 授权渗透测试
+对自有或客户授权资产执行真实攻击链验证：从外部侦察到域内横向移动的完整模拟，替代部分人工红队工作量，输出可在 Neo4j 图谱中回溯的攻击路径。
+
+### 红蓝对抗演练
+Blue Cell 提供本地防御侧监控，配合 Offensive Vaccine 循环（attack → defend → verify），检验检测与响应能力，把每次攻击发现转化为防御规则改进。
+
+### 安全研究与大模型能力评估
+研究 AI Agent 在长程多阶段攻击任务中的规划与自主决策能力；XBOW 基准 + LangSmith 追踪为 Agent 能力评估提供了可复现的测试床。
+
+### 编码 Agent 安全能力扩展
+通过 MCP 把红队工具注册进 Claude Code/Codex，让开发者在开发流程中直接对自家服务发起授权安全测试。
+
+---
+
+## Star 数据
+
+| 指标 | 数值 |
+|------|------|
+| ⭐ Stars | 7,188 |
+| 🍴 Forks | 1,449 |
+| 📅 创建时间 | 2025-06-06 |
+| 🌐 主要语言 | Python |
+| 📝 许可证 | Apache-2.0 |
+| 🏆 Trending | 2026-12-05 上榜（当日 +28 stars） |
+
+---
+
+## 总结
+
+Decepticon 是「AI 红队」赛道里少见的产品级开源项目：16 专家 Agent + LangGraph 编排 + Kali 沙箱双网络隔离的架构支撑了 98.08% 的 XBOW 基准通过率，交互式 tmux Shell 解决了以往 AI 渗透工具「只能跑非交互命令」的根本短板。它瞄准的不再是安全爱好者 demo 市场，而是真实渗透测试与红蓝对抗的专业工作流——开源 CLI 与托管云双轨并行，Offensive Vaccine 理念则指明了「进攻数据反哺防御」的长期方向。对安全从业者值得关注，对 Agent 工程开发者而言其多 Agent 编排与沙箱隔离设计同样是优秀的参考实现。
+
+---
+
+*数据来源：GitHub 仓库 (BitterSecurity/Decepticon)，2026 年 12 月 5 日访问*
+*首次分析：2026 年 12 月 5 日 | 最近更新：2026 年 12 月 5 日*
