@@ -15,7 +15,7 @@ Matt Pocock Skills 是由知名 TypeScript 教育者 Matt Pocock（拥有 60,000
 
 项目核心理念是将**数十年软件工程经验**编码为结构化的技能文件（SKILL.md），让 AI Agent 按照经过验证的工程最佳实践工作，而非盲目生成代码。每个技能都是**小型、可组合、易于适配**的，覆盖从需求对齐、测试驱动开发、调试到架构改进的全流程。
 
-项目凭借高质量的内容和 Matt Pocock 在 TypeScript 社区的影响力，目前 Star 总量已超过 32 万，成为 AI 编码技能领域最受欢迎的开源项目之一。技能通过 `npx skills@latest add mattpocock/skills` 一键安装，支持 Claude Code、Codex、OpenCode 等主流 AI 编码工具。
+项目凭借高质量的内容和 Matt Pocock 在 TypeScript 社区的影响力，目前 Star 总量已超过 34 万，成为 AI 编码技能领域最受欢迎的开源项目之一。技能通过 `npx skills@latest add mattpocock/skills` 一键安装，支持 Claude Code、Codex、OpenCode 等主流 AI 编码工具。
 
 ---
 
@@ -81,7 +81,7 @@ Matt Pocock 将多年 TypeScript 咨询和教学经验凝练为这些技能，�
 技能之间可以自由组合，例如先用 `/grill-with-docs` 对齐需求，再用 `/tdd` 编写代码，最后用 `/handoff` 交接——形成完整的工程工作流。
 
 ### 社区影响力巨大
-339.5K+ Stars，被 Medium、Substack 等平台广泛讨论，成为 AI 编码技能的标杆项目。
+340.1K+ Stars，被 Medium、Substack 等平台广泛讨论，成为 AI 编码技能的标杆项目。
 
 ---
 
@@ -105,9 +105,9 @@ Matt Pocock 将多年 TypeScript 咨询和教学经验凝练为这些技能，�
 
 | 指标 | 数值 |
 |------|------|
-| **总 Stars** | 339,540 |
-| **总 Forks** | 28,700 |
-| **今日新增 Stars** | +694 |
+| **总 Stars** | 340,168 |
+| **总 Forks** | 28,827 |
+| **今日新增 Stars** | +628 |
 | **许可证** | MIT |
 | **主要语言** | Shell |
 | **Watchers** | 529 |
@@ -1213,9 +1213,36 @@ Matt Pocock Skills 在 8 月下旬离榜一周后强势回榜，一周内星数�
 - GLOSSARY-MAP、grilling、wayfinder 等 5 个技能在一日内密集迭代（#1549-#1553），生态活跃度高。
 
 
+---
+
+### 更新 42 — 2026 年 12 月 6 日
+
+**更新原因**：项目再次登上 GitHub Trending（连续第四日在榜，第 43 次上榜），总 Stars 从 339,540 增至 340,168（+628，API 精确数据），正式突破 340K，Forks 从 28,700 增至 28,827（+127）。
+
+**最新动态**：
+
+连续第四日稳居 Trending，并跨过 340K Star 门槛。技能库迭代持续：12 月 5 日 implement-spec 技能升级为「委派全部动手工作（含调试）」（#1556），handoff 技能新增文档日期标注与内容时效性警告（#1554）；12 月 4 日 grilling 技能修复「子 Agent 探索期间停止追问」（#1553），domain-modeling 与 setup 技能接入 Fowler 的 bounded context 参考资料（#1551），setup-matt-pocock-skills 按 bounded context 提供 GLOSSARY-MAP（#1550）。仓库无新版本发布（最新仍为 10 月 29 日的 v1.3.2），增长由 AI 编码工程化趋势与技能生态口碑持续驱动。
+
+**最新 Star 数据**：
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|------|----------|----------|------|
+| 总 Stars | 339,540 | 340,168 | +628 |
+| 总 Forks | 28,700 | 28,827 | +127 |
+| 今日新增 | +694 | +628 | — |
+| Open Issues | 248 | 245 | — |
+
+**核心变化概要**：
+
+- 连续第四日在榜，总 Stars 正式突破 340K（340,168），距上次更新 +628
+- implement-spec 技能升级为委派全部动手工作含调试（#1556，12 月 5 日）
+- handoff 技能新增文档日期标注与时效性警告（#1554）
+- grilling 修复子 Agent 探索期间停止追问（#1553），GLOSSARY-MAP 接入 setup 流程（#1550）
+- Open Issues 从 248 降至 245，社区议题消化顺畅
+
 ## 总结
 
-Matt Pocock Skills 是**AI 编码技能领域的标杆项目**，339.5K+ Stars。它由 TypeScript 社区知名教育者 Matt Pocock 创建，包含 20+ 个精心设计的技能，覆盖需求对齐、测试驱动开发、调试、架构改进等全流程，旨在将 AI 编码助手从 "vibe coding" 提升为真正的工程实践。技能可通过 npx 一键安装，支持主流 AI 编码工具。
+Matt Pocock Skills 是**AI 编码技能领域的标杆项目**，340.1K+ Stars。它由 TypeScript 社区知名教育者 Matt Pocock 创建，包含 20+ 个精心设计的技能，覆盖需求对齐、测试驱动开发、调试、架构改进等全流程，旨在将 AI 编码助手从 "vibe coding" 提升为真正的工程实践。技能可通过 npx 一键安装，支持主流 AI 编码工具。
 
 ---
 
@@ -1224,4 +1251,4 @@ Matt Pocock Skills 是**AI 编码技能领域的标杆项目**，339.5K+ Stars�
 ---
 
 *数据来源：GitHub 仓库 (mattpocock/skills)，2026 年 12 月访问*
-*首次分析：2026 年 5 月 | 最近更新：2026 年 12 月 5 日*
+*首次分析：2026 年 5 月 | 最近更新：2026 年 12 月 6 日*
