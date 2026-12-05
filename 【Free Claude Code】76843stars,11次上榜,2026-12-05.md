@@ -69,10 +69,10 @@ free-claude-code 是一个轻量级的 API 代理服务器，它拦截 Claude Co
 
 | 指标 | 数值 |
 |------|------|
-| **总 Stars** | 69,436 |
-| **Forks** | 10,777 |
-| **今日新增** | +616 |
-| **许可证** | MIT License |
+| **总 Stars** | 76,843 |
+| **Forks** | 11,965 |
+| **今日新增** | +388 |
+| **许可证** | AGPL-3.0 |
 | **主要语言** | Python |
 
 ---
@@ -245,8 +245,8 @@ Star 增长 256 颗，日增 278 颗（Trending）。Use Claude Code, Codex and 
 
 ---
 
-*数据来源：GitHub 仓库 (Alishahryar1/free-claude-code)，2026 年 11 月访问*
-*首次分析：2026 年 8 月 | 最近更新：2026 年 11 月 13 日*
+*数据来源：GitHub 仓库 (Alishahryar1/free-claude-code)，2026 年 12 月访问*
+*首次分析：2026 年 8 月 | 最近更新：2026 年 12 月 5 日*
 
 ### 更新 9 — 2026 年 11 月 12 日
 
@@ -291,3 +291,27 @@ Star 增长 256 颗，日增 278 颗（Trending）。Use Claude Code, Codex and 
 1. 总 Stars 68,820 → 69,436（+616），突破 6.9 万
 2. Forks 10,717 → 10,777（+60），社区生态稳步扩张
 3. 单日三版本连发（v6.19.9→v6.19.11），5 个 patch 集中于协议翻译层稳定性
+
+---
+
+### 更新 11 — 2026 年 12 月 5 日（时隔 22 天再次登上 Trending，第 11 次上榜）
+
+**更新原因**：项目再次登上 GitHub Trending（第 11 次上榜），API 精确数据总 Stars 从 69,436 增至 76,843（+7,407），Forks 从 10,777 增至 11,965（+1,188），Open Issues 457。
+
+**最新动态**：
+项目延续高频发版节奏：12 月 3 日 v6.19.69 → v6.19.71 三连发，commits 集中在安装器与 provider 架构收敛——Windows PowerShell 环境下丢弃 PowerShell 7 模块路径（#2618）、内置 provider 改为单表驱动并清理失效代码（#2616）、attempt loop 统一接管 provider 执行并移除 Chat stream runner（#2615）。FCC 现聚合 61 个 provider（含 NVIDIA NIM、OpenRouter、Groq、Google AI Studio 等免费额度）与本地模型（Ollama/LM Studio/llama.cpp），月度免费 token 池超 13 亿，并支持原生浏览器会话（multi-harness + multi-model）与 Discord/Telegram 远程操控。许可证口径经社区文档核实更正为 AGPL-3.0。
+
+**最新 Star 数据**：
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|------|----------|----------|------|
+| 总 Stars | 69,436 | 76,843 | +7,407 |
+| 总 Forks | 10,777 | 11,965 | +1,188 |
+| Open Issues | 396 | 457 | +61 |
+
+**核心变化概要**：
+
+1. 总 Stars 69,436 → 76,843（+7,407），逼近 7.7 万
+2. v6.19.69–71 三连发：安装器修复 + provider 单表架构收敛
+3. Forks 10,777 → 11,965（+1,188）；61 provider / 1.3B+ 免费 token 生态持续扩张
+

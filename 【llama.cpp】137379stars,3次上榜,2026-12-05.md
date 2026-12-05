@@ -10,7 +10,7 @@
 
 ## 项目概述
 
-llama.cpp 是由保加利亚开发者 Georgi Gerganov 于 2023 年 3 月创建的开源 C/C++ 项目，最初目标极为朴素：在 Apple Silicon Mac 上以纯 CPU 推理运行 Meta 的 LLaMA 模型。然而，这个"周末项目"在短短几个月内便成长为本地 AI 推理领域最重要的基础设施之一，深刻改变了大型语言模型的部署方式。项目以 MIT 协议开源，拥有超过 115,000 个 GitHub Stars 和 19,000+ Fork，是整个 AI 开源生态中 Star 数最高的项目之一，甚至拥有自己的 [维基百科词条](https://en.wikipedia.org/wiki/Llama.cpp)。
+llama.cpp 是由保加利亚开发者 Georgi Gerganov 于 2023 年 3 月创建的开源 C/C++ 项目，最初目标极为朴素：在 Apple Silicon Mac 上以纯 CPU 推理运行 Meta 的 LLaMA 模型。然而，这个"周末项目"在短短几个月内便成长为本地 AI 推理领域最重要的基础设施之一，深刻改变了大型语言模型的部署方式。项目以 MIT 协议开源，拥有超过 137,000 个 GitHub Stars 和 26,000+ Fork，是整个 AI 开源生态中 Star 数最高的项目之一，甚至拥有自己的 [维基百科词条](https://en.wikipedia.org/wiki/Llama.cpp)。
 
 项目的核心价值在于打破了 LLM 推理对高端 GPU 服务器的依赖。通过创新性的量化技术和跨平台硬件后端支持，llama.cpp 让 7B 参数模型仅需 4GB 显存即可运行，70B 参数模型在消费级硬件上成为可能。它引入的 GGUF（GPT-Generated Unified Format）文件格式已成为本地 LLM 部署的事实标准，Hugging Face 上绝大多数开源模型都提供 GGUF 版本。从 Ollama 到 LM Studio，从 LlamaBarn 到 Llamafile，大量下游工具都基于 llama.cpp 构建或深度集成。
 
@@ -97,9 +97,9 @@ llama.cpp 已远不止一个推理引擎，而是整个本地 AI 生态的基石
 
 | 指标 | 数值 |
 |------|------|
-| 总 Star 数 | 134,219 |
-| 总 Fork 数 | 25,464 |
-| 今日新增 Star | +19,043（离榜期间累计） |
+| 总 Star 数 | 137,379 |
+| 总 Fork 数 | 26,562 |
+| 今日新增 Star | +169 |
 | 主要语言 | C++ |
 | 许可证 | MIT |
 | 创建时间 | 2023 年 3 月 10 日 |
@@ -138,4 +138,26 @@ llama.cpp 是本地大语言模型推理领域当之无愧的"基石项目"，�
 
 ---
 
-*数据来源：GitHub 仓库 (ggml-org/llama.cpp)，2026 年 11 月访问*
+*数据来源：GitHub 仓库 (ggml-org/llama.cpp)，2026 年 12 月访问*
+*首次分析：见文件头部 | 最近更新：2026 年 12 月 5 日*
+
+---
+
+### 更新 2 — 2026 年 12 月 5 日（再次登上 Trending，第 3 次上榜）
+
+**更新原因**：项目再次登上 GitHub Trending（第 3 次上榜），API 口径总 Stars 从 134,219 增至 137,379（+3,158），Forks 从 25,464 增至 26,562（+1,098），Open Issues 2,832。
+
+**最新动态**：Qwen4 支持落地（PR #33626，12 月 3 日 b12969 起）：`--spec-type draft-mtp` 启用 MTP 投机解码，n-gram 表（engram）默认走 SSD 按需加载（`--lazy-mode`），Q4_K_M 常驻内存可压至约 22GB。12 月 4-5 日连发 v1.1.1、b13004、b13005，commits 覆盖 rpc rdma_cm IB/iWARP 路径、5 种 gated-attn 架构末层 token 早裁剪、qwen35 d2t draft 词表裁剪 MTP 投机解码等；Vulkan/CUDA/Metal 多后端性能工作保持日常节奏。Qwen4-35B-A3B（35B MoE、3B 激活、1M 上下文）让 llama.cpp 再次成为「在本地跑最新开源旗舰模型」的首选载体。
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|------|----------|----------|------|
+| 总 Stars | 134,219 | 137,379 | +3,158 |
+| 总 Forks | 25,464 | 26,562 | +1,098 |
+| Open Issues | 2,575 | 2,832 | +257 |
+
+**核心变化概要**：
+
+1. 总 Stars 134,219 → 137,379（+3,158），向 14 万迈进
+2. Qwen4 支持合入：MTP 投机解码 + n-gram 表 SSD 按需加载
+3. Forks 25,464 → 26,562（+1,098）；b13004/b13005 单日双版本保持高频迭代
+
