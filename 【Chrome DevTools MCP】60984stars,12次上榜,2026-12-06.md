@@ -80,11 +80,11 @@ Chrome DevTools MCP 是由 Google Chrome DevTools 团队官方开源的 Model Co
 
 | 指标 | 数据 |
 |------|------|
-| 总 Stars | ⭐ 60,460 |
-| 总 Forks | 🍴 4,861 |
+| 总 Stars | ⭐ 60,984 |
+| 总 Forks | 🍴 5,042 |
 | 主要语言 | TypeScript |
 | 许可证 | Apache License 2.0 |
-| 最新版本 | v1.12.0 |
+| 最新版本 | v1.15.0 |
 | 贡献者 | 75+ |
 
 ---
@@ -394,6 +394,25 @@ Chrome DevTools MCP 是由 Google Chrome DevTools 团队官方开源的 Model Co
 
 
 
+
+### 更新 11 — 2026 年 12 月 6 日（再次登上 Trending，第 12 次上榜）
+
+**更新原因**：项目再次登上 GitHub Trending（第 12 次上榜），总 Stars 从 60,460 增至 60,984（+524，API 精确数据），Forks 从 4,861 增至 5,042（+181），两日 Forks 增量显著。
+
+**最新动态**：距上次更新仅两天。v1.15.0（12 月 2 日发布）后社区活跃度不减，近期提交聚焦超时处理与扩展模块稳定性——raceWithTimeout 中超时错误改为惰性创建（#3712），extensions 模块修复截止计时器清理并如实上报超时（#3611），并完成 .gitmodule 迁移清理（#3713）。项目持续稳居 AI 编码工具链中浏览器调试基础设施的头部位置，官方主数据表已同步刷新至最新版本 v1.15.0。
+
+**最新 Star 数据**：
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|------|----------|----------|------|
+| 总 Stars | 60,460 | 60,984 | +524 |
+| 总 Forks | 4,861 | 5,042 | +181 |
+
+**核心变化概要**：
+
+- 时隔两天再次上榜，单日增长 +524
+- Forks 突破 5,000（4,861 → 5,042，+181），社区贡献热度明显加速
+- 近期提交聚焦超时错误惰性创建（#3712）与 extensions 模块稳定性修复（#3611）
 ## 总结
 
 **Chrome DevTools MCP** 是 Google Chrome DevTools 团队官方推出的 MCP 服务器，通过标准化协议将 Chrome 浏览器完整的调试、自动化和性能分析能力赋予 AI 编码助手。项目以 TypeScript 编写，基于 Puppeteer 和 CDP 实现，提供 20+ 精心设计的工具（涵盖页面交互、网络监控、性能追踪、内存分析、Lighthouse 审计等），并与 Claude Code、Copilot、Cursor、Gemini 等 20+ 主流 AI 客户端无缝集成。凭借官方团队背书、活跃的社区和极低的上手门槛（一行 npx 命令即可启动），该项目已成为 AI 辅助 Web 开发领域最受欢迎的基础设施之一，拥有超过 60,000 Stars 和 4,800 Forks，代表了 AI 编码从"写代码"走向"端到端构建和调试真实网页"的重要趋势。
@@ -401,4 +420,4 @@ Chrome DevTools MCP 是由 Google Chrome DevTools 团队官方开源的 Model Co
 ---
 
 *数据来源：GitHub 仓库 (ChromeDevTools/chrome-devtools-mcp)，2026 年 12 月访问*
-*首次分析：2026 年 7 月 | 最近更新：2026 年 12 月 4 日*
+*首次分析：2026 年 7 月 | 最近更新：2026 年 12 月 6 日*
