@@ -84,20 +84,47 @@ Blue Cell 提供本地防御侧监控，配合 Offensive Vaccine 循环（attack
 
 | 指标 | 数值 |
 |------|------|
-| ⭐ Stars | 7,188 |
-| 🍴 Forks | 1,449 |
+| ⭐ Stars | 7,737 |
+| 🍴 Forks | 1,559 |
 | 📅 创建时间 | 2025-06-06 |
 | 🌐 主要语言 | Python |
 | 📝 许可证 | Apache-2.0 |
-| 🏆 Trending | 2026-12-05 上榜（当日 +28 stars） |
+| 🏆 Trending | 2026-12-05、2026-12-07 两次上榜（12-07 当日 +73 stars） |
 
 ---
 
 ## 总结
 
 Decepticon 是「AI 红队」赛道里少见的产品级开源项目：16 专家 Agent + LangGraph 编排 + Kali 沙箱双网络隔离的架构支撑了 98.08% 的 XBOW 基准通过率，交互式 tmux Shell 解决了以往 AI 渗透工具「只能跑非交互命令」的根本短板。它瞄准的不再是安全爱好者 demo 市场，而是真实渗透测试与红蓝对抗的专业工作流——开源 CLI 与托管云双轨并行，Offensive Vaccine 理念则指明了「进攻数据反哺防御」的长期方向。对安全从业者值得关注，对 Agent 工程开发者而言其多 Agent 编排与沙箱隔离设计同样是优秀的参考实现。
+## 📋 更新记录
+
+### 更新 1 — 2026年12月7日
+
+**更新原因**：时隔两天再次登上 GitHub Trending（第 2 次上榜），Stars 较上次记录 +549（7,188 → 7,737），Forks +110（1,449 → 1,559）。
+
+**最新动态**：项目进入高频迭代期，最近两日（12-06）连续合并 8+ 个 commit，核心进展集中在 Rust 运行时的产品化：
+
+- **Rust「Quantum Harness」运行时开源发布**：runtime 升级到公开发布的 0.0.2 版本（crates 从 0.0.1 → 0.0.2），agent 执行事件开始落盘 events.jsonl，为可观测性与回放分析打基础。
+- **角色模型体系迁移至 Rust runtime**：role model profiles 已移植到 Quantum runtime，并恢复了 role-purpose API 供 Rust CLI/TUI 流程使用。
+- **sandbox-web 增强**：学习到的路由现在可在 Rust CLI 中持久化，沙箱内探索状态跨会话保留。
+- **版本线**：最新正式 release 为 v2.2.2（2026-10-28），2.x 系列自 10 月底 v2.0.0 以来保持密集小版本迭代。
+
+**Star 数据**：
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|------|----------|----------|------|
+| ⭐ Stars | 7,188 | 7,737 | +549 |
+| 🍴 Forks | 1,449 | 1,559 | +110 |
+
+**核心变化概要**：
+
+1. Rust Quantum Harness 0.0.2 公开发布，执行事件落盘 events.jsonl
+2. role model profiles 移植 Rust runtime，恢复 role-purpose API（CLI/TUI）
+3. sandbox-web 学习路由在 Rust CLI 持久化
+4. 两日 8+ commits 高频迭代，最新 release v2.2.2
+
 
 ---
 
 *数据来源：GitHub 仓库 (BitterSecurity/Decepticon)，2026 年 12 月 5 日访问*
-*首次分析：2026 年 12 月 5 日 | 最近更新：2026 年 12 月 5 日*
+*首次分析：2026 年 12 月 5 日 | 最近更新：2026 年 12 月 7 日*
