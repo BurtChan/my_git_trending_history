@@ -82,8 +82,8 @@ agent 循环、对话、连接器令牌、模型密钥全部留在本机 secret 
 
 | 指标 | 数值 |
 |------|------|
-| 总 Stars | 20,320 |
-| 总 Forks | 2,928 |
+| 总 Stars | 21,039 |
+| 总 Forks | 3,053 |
 | 主要语言 | Python |
 | 许可证 | MIT |
 | 创建时间 | 2026-07-20 |
@@ -116,6 +116,24 @@ OpenWorker 是吴恩达交出的「AI 干活」答卷——不只是又一个 ag
 1. Stars 20,197 → 20,320（+123），连续第二日登上 Trending；
 2. Harness Builder SDK beta.9 发布，agent memory 指南补齐开发者文档短板；
 3. 开发工具指纹修复提升 SDK 会话稳定性，面向 Harness 生态开发者的体验持续打磨。
+### 更新 2 — 2026年12月6日
+
+**更新原因**：连续第三日登上 Trending（第 3 次上榜），单日 +719 Stars，模型目录持续扩充。
+
+**最新动态**：OpenWorker 在榜热度延续，总 Stars 从 20,320 增至 21,039（+719），Forks 从 2,928 增至 3,053（+125）。12 月 3 日模型目录一天内两度扩充：Amazon Ergo 1.0 经 OpenRouter、Bedrock 与 Hugging Face router 三通道接入 catalog 与价格表（OPE-328），GLM 5.4 经 OpenRouter 同步上架（OPE-327）；SDK 会话现在可跨版本升级保留并新增 compaction 控制入口（PR #984）；macOS supervisor 关闭信号序列化与退出等待修复（PR #982）提升桌面端稳定性。aisuite 统一模型层的 catalog 扩张速度成为其桌面 agent 差异化的核心抓手之一。
+
+**最新 Star 数据**：
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|------|----------|----------|------|
+| 总 Stars | 20,320 | 21,039 | +719 |
+| 总 Forks | 2,928 | 3,053 | +125 |
+
+**核心变化概要**：
+1. Stars 20,320 → 21,039（+719），连续第三日登上 Trending；
+2. Amazon Ergo 1.0（三通道）与 GLM 5.4 同日入列模型目录，价格表同步更新；
+3. SDK 会话跨升级保留 + compaction 控制，macOS supervisor 关闭链路修复。
+
 
 ---
 
