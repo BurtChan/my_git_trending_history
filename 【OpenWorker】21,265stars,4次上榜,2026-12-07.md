@@ -82,8 +82,8 @@ agent 循环、对话、连接器令牌、模型密钥全部留在本机 secret 
 
 | 指标 | 数值 |
 |------|------|
-| 总 Stars | 21,039 |
-| 总 Forks | 3,053 |
+| 总 Stars | 21,265 |
+| 总 Forks | 3,094 |
 | 主要语言 | Python |
 | 许可证 | MIT |
 | 创建时间 | 2026-07-20 |
@@ -134,6 +134,24 @@ OpenWorker 是吴恩达交出的「AI 干活」答卷——不只是又一个 ag
 2. Amazon Ergo 1.0（三通道）与 GLM 5.4 同日入列模型目录，价格表同步更新；
 3. SDK 会话跨升级保留 + compaction 控制，macOS supervisor 关闭链路修复。
 
+
+### 更新 3 — 2026年12月7日
+
+**更新原因**：连续第四日登上 Trending（第 4 次上榜），单日 +226 Stars（API 口径 21,039 → 21,265），Forks 3,053 → 3,094（+41）。
+
+**最新动态**：OpenWorker 连续第四日在榜，总 Stars 从 21,039 增至 21,265（+226），Forks 从 3,053 增至 3,094（+41）。12 月 4 日开发主线聚焦 SDK 与记忆：Harness builder 技能新增 agent memory 指南（PR #992），saved SDK 会话现在可跨开发工具编辑保留（fingerprinting 修复，PR #991），harness-builder-beta9 发布（PR #990）。「治理即架构」叙事延续，桌面双产品线（桌面应用 + Harness SDK）进入生态建设期。
+
+**最新 Star 数据**：
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|------|----------|----------|------|
+| 总 Stars | 21,039 | 21,265 | +226 |
+| 总 Forks | 3,053 | 3,094 | +41 |
+
+**核心变化概要**：
+1. Stars 21,039 → 21,265（+226），连续第四日登上 Trending；
+2. Harness builder 技能新增 agent memory 指南（PR #992）+ beta9 发布（PR #990）；
+3. SDK 会话跨开发工具编辑保留（fingerprinting 修复，PR #991）。
 
 ---
 
