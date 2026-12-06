@@ -69,9 +69,9 @@ free-claude-code 是一个轻量级的 API 代理服务器，它拦截 Claude Co
 
 | 指标 | 数值 |
 |------|------|
-| **总 Stars** | 76,843 |
-| **Forks** | 11,965 |
-| **今日新增** | +388 |
+| **总 Stars** | 77,393 |
+| **Forks** | 12,101 |
+| **今日新增** | +397 |
 | **许可证** | AGPL-3.0 |
 | **主要语言** | Python |
 
@@ -246,7 +246,7 @@ Star 增长 256 颗，日增 278 颗（Trending）。Use Claude Code, Codex and 
 ---
 
 *数据来源：GitHub 仓库 (Alishahryar1/free-claude-code)，2026 年 12 月访问*
-*首次分析：2026 年 8 月 | 最近更新：2026 年 12 月 5 日*
+*首次分析：2026 年 8 月 | 最近更新：2026 年 12 月 6 日*
 
 ### 更新 9 — 2026 年 11 月 12 日
 
@@ -315,3 +315,25 @@ Star 增长 256 颗，日增 278 颗（Trending）。Use Claude Code, Codex and 
 2. v6.19.69–71 三连发：安装器修复 + provider 单表架构收敛
 3. Forks 10,777 → 11,965（+1,188）；61 provider / 1.3B+ 免费 token 生态持续扩张
 
+---
+
+### 更新 12 — 2026 年 12 月 6 日（连续第二天在榜，第 12 次上榜）
+
+**更新原因**：项目连续第二天登上 GitHub Trending（第 12 次上榜），API 精确数据总 Stars 从 76,843 增至 77,393（+550），Forks 从 11,965 增至 12,101（+136），Open Issues 457 → 461。
+
+**最新动态**：
+项目保持活跃迭代：12 月 3 日单日合并 4 个 patch——Windows PowerShell 环境下安装器丢弃 PowerShell 7 模块路径（#2618）、内置 provider 改为单表驱动构建并清理失效代码（#2616）、attempt loop 统一接管 provider 执行并移除 Chat stream runner（#2615）、Telegram/Discord markdown 改用统一 walker 渲染（#2612）；12 月 2 日引入 per-request ProviderCall 结构（#2608）并收紧类型检查（对 Any 返回、未知属性直接报错，#2607）。61 provider 聚合（NVIDIA NIM、OpenRouter、Groq、Google AI Studio 等免费额度）与本地模型支持格局不变，月度免费 token 池保持 13 亿以上。
+
+**最新 Star 数据**：
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|------|----------|----------|------|
+| 总 Stars | 76,843 | 77,393 | +550 |
+| 总 Forks | 11,965 | 12,101 | +136 |
+| Open Issues | 457 | 461 | +4 |
+
+**核心变化概要**：
+
+1. 总 Stars 76,843 → 77,393（+550），突破 7.7 万
+2. Telegram/Discord markdown 统一 walker 渲染，消息平台输出一致性提升
+3. Forks 11,965 → 12,101（+136）；61 provider / 1.3B+ 免费 token 生态持续扩张
