@@ -80,8 +80,8 @@ Chrome DevTools MCP 是由 Google Chrome DevTools 团队官方开源的 Model Co
 
 | 指标 | 数据 |
 |------|------|
-| 总 Stars | ⭐ 60,984 |
-| 总 Forks | 🍴 5,042 |
+| 总 Stars | ⭐ 61,605 |
+| 总 Forks | 🍴 5,163 |
 | 主要语言 | TypeScript |
 | 许可证 | Apache License 2.0 |
 | 最新版本 | v1.15.0 |
@@ -413,11 +413,31 @@ Chrome DevTools MCP 是由 Google Chrome DevTools 团队官方开源的 Model Co
 - 时隔两天再次上榜，单日增长 +524
 - Forks 突破 5,000（4,861 → 5,042，+181），社区贡献热度明显加速
 - 近期提交聚焦超时错误惰性创建（#3712）与 extensions 模块稳定性修复（#3611）
+### 更新 12 — 2026 年 12 月 7 日（再次登上 Trending，第 13 次上榜）
+
+**更新原因**：项目连续第二日登上 GitHub Trending（第 13 次上榜），总 Stars 从 60,984 增至 61,605（+621，API 精确数据），Forks 从 5,042 增至 5,163（+121）。
+
+**最新动态**：v1.15.0 发布后社区热度不减，近期提交继续打磨稳定性——包括超时竞速工具 raceWithTimeout 的惰性错误创建（#3712）、extensions 模块截止计时器清理与如实超时上报（#3611）等。项目在 AI 编码工具链中作为浏览器调试基础设施的地位持续巩固，README 主数据已同步刷新。
+
+**最新 Star 数据**：
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|------|----------|----------|------|
+| 总 Stars | 60,984 | 61,605 | +621 |
+| 总 Forks | 5,042 | 5,163 | +121 |
+
+**核心变化概要**：
+
+- 连续第二天在榜，单日增长 +621，累计第 13 次上榜
+- Forks 同步增长至 5,163，社区贡献持续活跃
+- v1.15.0 后迭代聚焦超时处理与扩展模块稳定性
+
+
 ## 总结
 
-**Chrome DevTools MCP** 是 Google Chrome DevTools 团队官方推出的 MCP 服务器，通过标准化协议将 Chrome 浏览器完整的调试、自动化和性能分析能力赋予 AI 编码助手。项目以 TypeScript 编写，基于 Puppeteer 和 CDP 实现，提供 20+ 精心设计的工具（涵盖页面交互、网络监控、性能追踪、内存分析、Lighthouse 审计等），并与 Claude Code、Copilot、Cursor、Gemini 等 20+ 主流 AI 客户端无缝集成。凭借官方团队背书、活跃的社区和极低的上手门槛（一行 npx 命令即可启动），该项目已成为 AI 辅助 Web 开发领域最受欢迎的基础设施之一，拥有超过 60,000 Stars 和 4,800 Forks，代表了 AI 编码从"写代码"走向"端到端构建和调试真实网页"的重要趋势。
+**Chrome DevTools MCP** 是 Google Chrome DevTools 团队官方推出的 MCP 服务器，通过标准化协议将 Chrome 浏览器完整的调试、自动化和性能分析能力赋予 AI 编码助手。项目以 TypeScript 编写，基于 Puppeteer 和 CDP 实现，提供 20+ 精心设计的工具（涵盖页面交互、网络监控、性能追踪、内存分析、Lighthouse 审计等），并与 Claude Code、Copilot、Cursor、Gemini 等 20+ 主流 AI 客户端无缝集成。凭借官方团队背书、活跃的社区和极低的上手门槛（一行 npx 命令即可启动），该项目已成为 AI 辅助 Web 开发领域最受欢迎的基础设施之一，拥有超过 61,000 Stars 和 5,100 Forks，代表了 AI 编码从"写代码"走向"端到端构建和调试真实网页"的重要趋势。
 
 ---
 
 *数据来源：GitHub 仓库 (ChromeDevTools/chrome-devtools-mcp)，2026 年 12 月访问*
-*首次分析：2026 年 7 月 | 最近更新：2026 年 12 月 6 日*
+*首次分析：2026 年 7 月 | 最近更新：2026 年 12 月 7 日*
