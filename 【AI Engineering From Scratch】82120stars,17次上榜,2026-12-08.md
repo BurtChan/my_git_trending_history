@@ -87,9 +87,9 @@ AI Engineering From Scratch 是一个**全面、免费、开源的 AI 工程课�
 
 | 指标 | 数值 |
 |------|------|
-| **总 Stars** | 61,165 |
-| **总 Forks** | 10,515 |
-| **今日新增 Stars** | +855 |
+| **总 Stars** | 82,120 |
+| **总 Forks** | 14,830 |
+| **今日新增 Stars** | +219 |
 | **许可证** | MIT |
 | **创建时间** | 2025 年 |
 | **主要语言** | Python、TypeScript、Rust、Julia |
@@ -415,8 +415,33 @@ AI Engineering From Scratch 在过去数月经历了爆发式增长，Stars 从�
 
 > 更新依据：GitHub API 2026-09-30 数据；今日榜单增量 +855 为 Trending 页面口径
 
----
 
+### 更新 16 — 2026 年 12 月 8 日（时隔 69 天回榜，期间 +2,125 Stars）
+
+**更新原因**：项目再次登上 GitHub Trending（今日 +60 ~ +219 不等），数据有实质增长且出现重要版本发布。
+
+**最新动态**：
+
+项目近 10 天连续发布三版专题内容：Edition 2026.11.5（AI Engineering Landscape 全景图）、Edition 2026.11.6（浏览器内运行 Lessons，支持零环境上手）、Edition 2026.12.1（SGLang 1.0、Trace Replay 与 Agent-Ready Pages），持续保持每周一更的内容节奏。
+
+本次内容聚焦推理引擎与 Agent 基础设施两大热点：SGLang 1.0 的正式发布被纳入课程体系，新增的 Trace Replay 章节讲解 Agent 调用链回放调试方法，「Agent-Ready Pages」则讨论面向 Agent 的文档结构化改造。
+
+项目自 9 月 30 日上次上榜后累计增长约 2.1 万 Stars，本次以单日 +219 的增量时隔 69 天重回 Trending，总量突破 8.2 万，是该课程类仓库历史上最高的存量水平。
+
+**最新 Star 数据**：
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|------|----------|----------|------|
+| 总 Stars | 61,165 | 82,120 | +20,953 |
+| 总 Forks | 10,515 | 14,830 | +4,315 |
+| 今日新增 | +855 | +219 | — |
+
+**核心变化概要**：
+
+1. 单日 +219 Stars，总量从 61,165 增至 82,120（+20,953），Forks 从 10,515 增至 14,830
+2. 近 10 天连发三版专题：AI Engineering Landscape、浏览器内 Lessons、SGLang 1.0 与 Trace Replay
+3. 内容持续追踪推理引擎（SGLang 1.0）与 Agent 基础设施（Agent-Ready Pages、Trace Replay）前沿
+4. 时隔 69 天重回 Trending，课程类仓库保持每周一更的罕见内容节奏
 ## 总结
 
 AI Engineering From Scratch 是**目前最全面的免费 AI 工程开源课程之一**，61K+ Stars。它由 Rohit Ghumare 创建，包含 428 节动手课程和 20 个结构化阶段，从数学基础到生产级 AI 系统部署全程覆盖。项目坚持"Build, Don't Import"理念，要求学习者从原始数学开始实现每个算法，确保对底层原理的深度理解。支持 Python、TypeScript、Rust、Julia 四种语言，并内置评估工具和 SkillKit 集成，是自学者和转型开发者进入 AI 工程领域的优质资源。
@@ -425,4 +450,4 @@ AI Engineering From Scratch 是**目前最全面的免费 AI 工程开源课程�
 
 *数据来源：GitHub 仓库 (rohitg00/ai-engineering-from-scratch)、项目官网 (aiengineeringfromscratch.com)、Reddit、Trendshift（2026 年 5 月访问）*
 
-*首次分析：2026 年 5 月 | 最近更新：2026 年 9 月 30 日*
+*首次分析：2026 年 5 月 | 最近更新：2026 年 12 月 8 日*
