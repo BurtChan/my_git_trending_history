@@ -80,8 +80,8 @@ Chrome DevTools MCP 是由 Google Chrome DevTools 团队官方开源的 Model Co
 
 | 指标 | 数据 |
 |------|------|
-| 总 Stars | ⭐ 61,605 |
-| 总 Forks | 🍴 5,163 |
+| 总 Stars | ⭐ 62,148 |
+| 总 Forks | 🍴 5,257 |
 | 主要语言 | TypeScript |
 | 许可证 | Apache License 2.0 |
 | 最新版本 | v1.15.0 |
@@ -432,6 +432,27 @@ Chrome DevTools MCP 是由 Google Chrome DevTools 团队官方开源的 Model Co
 - Forks 同步增长至 5,163，社区贡献持续活跃
 - v1.15.0 后迭代聚焦超时处理与扩展模块稳定性
 
+---
+
+### 更新 13 — 2026 年 12 月 9 日（再次登上 Trending，第 14 次上榜）
+
+**更新原因**：项目再次登上 GitHub Trending（第 14 次上榜），总 Stars 从 61,605 增至 62,148（+542，API 精确数据），Forks 从 5,163 增至 5,257（+94）。
+
+**最新动态**：距上次上榜仅隔一天，v1.15.0 后迭代节奏不减。12 月 8 日主干集中在一组以「for_agents」标记的自动化维护提交：上调空闲内存占用预算、在 GitHub 测试工作流加载 node_modules hook、恢复 evaluate_script 导航测试并将内存泄漏测试纳入 push 主干门禁；12 月 7 日 feat 提交将 DevTools comments 工具默认启用（默认开启面向代理的批注能力），IssuesManager 辅助函数改为显式依赖注入。项目在 AI 编码工具链中作为浏览器调试基础设施的地位持续巩固。
+
+**最新 Star 数据**：
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|------|----------|----------|------|
+| 总 Stars | 61,605 | 62,148 | +542 |
+| 总 Forks | 5,163 | 5,257 | +94 |
+
+**核心变化概要**：
+
+- 时隔一天再次上榜（第 14 次上榜），单日增长 +542
+- Forks 增至 5,257（+94），社区贡献保持活跃
+- DevTools comments 工具默认启用；「for_agents」系列自动化维护提交密集落地，内存预算上调、泄漏测试进主干门禁
+
 
 ## 总结
 
@@ -440,4 +461,4 @@ Chrome DevTools MCP 是由 Google Chrome DevTools 团队官方开源的 Model Co
 ---
 
 *数据来源：GitHub 仓库 (ChromeDevTools/chrome-devtools-mcp)，2026 年 12 月访问*
-*首次分析：2026 年 7 月 | 最近更新：2026 年 12 月 7 日*
+*首次分析：2026 年 7 月 | 最近更新：2026 年 12 月 9 日*
