@@ -84,8 +84,8 @@ Blue Cell 提供本地防御侧监控，配合 Offensive Vaccine 循环（attack
 
 | 指标 | 数值 |
 |------|------|
-| ⭐ Stars | 7,737 |
-| 🍴 Forks | 1,559 |
+| ⭐ Stars | 8,924 |
+| 🍴 Forks | 1,801 |
 | 📅 创建时间 | 2025-06-06 |
 | 🌐 主要语言 | Python |
 | 📝 许可证 | Apache-2.0 |
@@ -124,7 +124,25 @@ Decepticon 是「AI 红队」赛道里少见的产品级开源项目：16 专家
 4. 两日 8+ commits 高频迭代，最新 release v2.2.2
 
 
+### 更新 2 — 2026年12月8日
+
+**更新原因**：连续第二日登上 Trending（第 3 次上榜），API 精确数据总 Stars 从 7,737 增至 8,924（+1,187），Forks 从 1,559 增至 1,801（+242）。
+
+**最新动态**：Quantum Rust runtime 持续高速演进，12 月 7 日单日合并 5+ 项核心提交：搜索会话 checkpoint 核心移植（#1310）、Quantum compaction 事件持久化（#1307）、Quantum stream 状态恢复与 fallback（#1306）、模型输出上限移植到 Quantum runtime（#1304）。最近 release 仍为 v2.2.2（10 月 28 日），新能力以主干高速迭代形式交付，运行时稳定性与会话恢复能力明显增强。
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+| --- | --- | --- | --- |
+| ⭐ Stars | 7,737 | 8,924 | +1,187 |
+| 🍴 Forks | 1,559 | 1,801 | +242 |
+
+**核心变化概要**：
+
+1. Stars 单日 +1,187（+15.3%），红队 Agent 赛道热度延续；
+2. Quantum runtime 补齐搜索会话 checkpoint 与 compaction 事件持久化；
+3. 模型输出上限（output caps）移植完成，stream 异常时 fallback 路径恢复。
+
+
 ---
 
 *数据来源：GitHub 仓库 (BitterSecurity/Decepticon)，2026 年 12 月 5 日访问*
-*首次分析：2026 年 12 月 5 日 | 最近更新：2026 年 12 月 7 日*
+*首次分析：2026 年 12 月 5 日 | 最近更新：2026 年 12 月 8 日*
