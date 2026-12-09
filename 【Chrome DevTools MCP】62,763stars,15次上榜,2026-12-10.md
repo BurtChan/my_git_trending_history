@@ -80,11 +80,11 @@ Chrome DevTools MCP 是由 Google Chrome DevTools 团队官方开源的 Model Co
 
 | 指标 | 数据 |
 |------|------|
-| 总 Stars | ⭐ 62,148 |
-| 总 Forks | 🍴 5,257 |
+| 总 Stars | ⭐ 62,763 |
+| 总 Forks | 🍴 5,283 |
 | 主要语言 | TypeScript |
 | 许可证 | Apache License 2.0 |
-| 最新版本 | v1.15.0 |
+| 最新版本 | v1.16.0 |
 | 贡献者 | 75+ |
 
 ---
@@ -454,11 +454,34 @@ Chrome DevTools MCP 是由 Google Chrome DevTools 团队官方开源的 Model Co
 - DevTools comments 工具默认启用；「for_agents」系列自动化维护提交密集落地，内存预算上调、泄漏测试进主干门禁
 
 
+
+### 更新 14 — 2026 年 12 月 10 日（连续第二日在榜，第 15 次上榜）
+
+**更新原因**：项目连续第二天登上 GitHub Trending（第 15 次上榜），总 Stars 从 62,148 增至 62,763（+615，API 精确数据），Forks 从 5,257 增至 5,283（+26）。
+
+**最新动态**：v1.16.0（12 月 9 日发布）将 DevTools comments 工具默认启用；发布流程改造——release-please 无法为 for_agents 分支开 release PR，新增本地 release 脚本与 mirror release tagging 脚本/工作流；修复 service worker 日志收集器对丢弃参数的释放问题；README 引导用户到 crbug.com 提交 issue。官方主数据表已同步刷新至最新版本 v1.16.0。
+
+**最新 Star 数据**：
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|------|----------|----------|------|
+| 总 Stars | 62,148 | 62,763 | +615 |
+| 总 Forks | 5,257 | 5,283 | +26 |
+
+**核心变化概要**：
+
+- 连续第二日在榜（第 15 次上榜），单日 +615
+- v1.16.0 发布：DevTools comments 工具默认启用
+- 发布流程改造：本地 release 脚本 + mirror release tagging 工作流
+
+---
+
+
 ## 总结
 
-**Chrome DevTools MCP** 是 Google Chrome DevTools 团队官方推出的 MCP 服务器，通过标准化协议将 Chrome 浏览器完整的调试、自动化和性能分析能力赋予 AI 编码助手。项目以 TypeScript 编写，基于 Puppeteer 和 CDP 实现，提供 20+ 精心设计的工具（涵盖页面交互、网络监控、性能追踪、内存分析、Lighthouse 审计等），并与 Claude Code、Copilot、Cursor、Gemini 等 20+ 主流 AI 客户端无缝集成。凭借官方团队背书、活跃的社区和极低的上手门槛（一行 npx 命令即可启动），该项目已成为 AI 辅助 Web 开发领域最受欢迎的基础设施之一，拥有超过 61,000 Stars 和 5,100 Forks，代表了 AI 编码从"写代码"走向"端到端构建和调试真实网页"的重要趋势。
+**Chrome DevTools MCP** 是 Google Chrome DevTools 团队官方推出的 MCP 服务器，通过标准化协议将 Chrome 浏览器完整的调试、自动化和性能分析能力赋予 AI 编码助手。项目以 TypeScript 编写，基于 Puppeteer 和 CDP 实现，提供 20+ 精心设计的工具（涵盖页面交互、网络监控、性能追踪、内存分析、Lighthouse 审计等），并与 Claude Code、Copilot、Cursor、Gemini 等 20+ 主流 AI 客户端无缝集成。凭借官方团队背书、活跃的社区和极低的上手门槛（一行 npx 命令即可启动），该项目已成为 AI 辅助 Web 开发领域最受欢迎的基础设施之一，拥有超过 62,000 Stars 和 5,200 Forks，代表了 AI 编码从"写代码"走向"端到端构建和调试真实网页"的重要趋势。
 
 ---
 
 *数据来源：GitHub 仓库 (ChromeDevTools/chrome-devtools-mcp)，2026 年 12 月访问*
-*首次分析：2026 年 7 月 | 最近更新：2026 年 12 月 9 日*
+*首次分析：2026 年 7 月 | 最近更新：2026 年 12 月 10 日*
