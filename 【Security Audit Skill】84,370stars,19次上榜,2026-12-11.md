@@ -70,9 +70,9 @@ Security Audit Skill 是 Cloudflare 官方发布的 Claude Code Skill，专注�
 
 | 指标 | 数值 |
 |------|------|
-| 总 Stars | 65,136 |
-| 总 Forks | 4,225 |
-| 今日新增 | +1,337 |
+| 总 Stars | 84,370 |
+| 总 Forks | 5,784 |
+| 今日新增 | +453 |
 | 许可证 | MIT |
 
 ---
@@ -437,11 +437,33 @@ Security Audit Skill 是 Cloudflare 官方发布的 Claude Code Skill，专注�
 - Open Issues 单日 +35 创回榜以来新高，真实使用深度在提升
 - 代码零更新背景下持续吸星，官方 Skill 生态卡位价值持续兑现
 
+---
+
+### 更新 18 — 2026 年 12 月 11 日（时隔一个多月再次上榜）
+
+**更新原因**：项目再次登上 GitHub Trending 榜单
+
+**最新动态**：Cloudflare Security Audit Skill 时隔一个多月（上次记录 11 月 8 日）再次上榜，总 Stars 从 65,136 增长至 84,370（区间累计 +19,234），Forks 从 4,225 增至 5,784（+1,559），Open Issues 从 116 增至 160（+44）——issue 数量上升反映真实审计场景使用量持续扩大。期间仓库迎来近三个月最大的一次能力升级：11 月 27 日「Rebuild the skill around a scripted unit review」将默认全量审计重构为脚本化的单元审计，由 scripts 规划仓库审计流程，大幅提升可重复性；12 月初继续修复 Windows CI 的 git config 问题。
+
+**最新 Star 数据**：
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|------|----------|----------|------|
+| 总 Stars | 65,136 | 84,370 | +19,234 |
+| 总 Forks | 4,225 | 5,784 | +1,559 |
+| 今日新增 | +1,337 | +453 | — |
+| Open Issues | 116 | 160 | +44 |
+
+**核心变化**：
+- Star 65,136 → 84,370（区间 +19,234），时隔一个多月回榜，站稳 8.4 万
+- 11 月 27 日审计架构重构：默认全量审计改为脚本化单元审计，可重复性大幅提升
+- Forks +1,559 至 5,784，Open Issues +44 至 160，真实使用深度在提升
+
 ## 总结
 
 Cloudflare Security Audit Skill 把企业级安全审计能力以 Skill 形式下放到每个开发者的 AI 编程助手中，官方背书 + 领域知识 + 零成本集成三重优势使其成为「AI 安全审计」赛道的标杆尝试，5.3K Star 的起步速度印证了市场痛点。
 
 ---
 
-*数据来源：GitHub 仓库 (cloudflare/security-audit-skill)，2026 年 11 月访问*
-*首次分析：2026-09-16 | 最近更新：2026-11-08*
+*数据来源：GitHub 仓库 (cloudflare/security-audit-skill)，2026 年 12 月访问*
+*首次分析：2026-09-16 | 最近更新：2026-12-11*
