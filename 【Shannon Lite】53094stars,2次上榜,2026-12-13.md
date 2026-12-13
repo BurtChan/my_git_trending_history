@@ -161,6 +161,28 @@ npx @keygraph/shannon status
 
 ---
 
+## 📋 更新记录
+
+### 更新 1 — 2026 年 12 月 13 日（时隔 8 个月再次登上 Trending）
+
+**更新原因**：Shannon 时隔约 8 个月再次登上 GitHub Trending（首次分析时 Star 46,407），当前 Star 53,094（+6,687），Forks 6,286。
+
+**最新动态**：Shannon 迭代至 v3.7.0（2026-12-02 发布），近期重点包括：插件生态推进——已为 Claude 与 OpenAI 的插件目录上架做准备（plugin directory listings）；新增 xAI 网络访问权限前置校验（scan 前验证 xAI cyber access）；官方文档确认支持通过 setup-token 或 Pi 登录接入 Claude Code 订阅；Temporal 工作流引擎升级至 1.10.1。产品定位持续聚焦「白盒 AI 渗透测试 + CI/CD 持续安全验证」。
+
+**最新 Star 数据**：
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|------|----------|----------|------|
+| 总 Stars | 46,407 | 53,094 | +6,687 |
+| 总 Forks | — | 6,286 | —（首次无记录） |
+
+**核心变化概要**：
+- 8 个月 Star 增长 14.4%，累计突破 5.3 万
+- v3.7.0 发布，插件目录上架准备与 xAI 访问前置校验落地
+- 官方接入 Claude Code 订阅支持，降低使用门槛
+
+---
+
 ## 一句话总结
 
 > Shannon 是一款基于多代理架构和 Anthropic Claude 的自主式白盒 AI 渗透测试工具，通过源代码分析识别攻击向量并执行真实漏洞利用来验证漏洞，以"无法利用即不报告"的原则为 Web 应用和 API 安全提供按需、持续的安全测试能力。
@@ -173,3 +195,8 @@ npx @keygraph/shannon status
 - [Keygraph 官网](https://keygraph.io)
 - [Discord 社区](https://github.com/KeygraphHQ/shannon#community--support)
 - [基准测试详情](https://github.com/KeygraphHQ/shannon#benchmark)
+
+---
+
+*数据来源：GitHub 仓库 (KeygraphHQ/shannon)，2026 年 12 月访问*
+*首次分析：2026 年 4 月 | 最近更新：2026 年 12 月 13 日*
