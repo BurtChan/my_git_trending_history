@@ -71,9 +71,9 @@ openai/skills 是 OpenAI 官方维护的 **Skills Catalog for Codex**——Codex
 
 | 指标 | 数值 |
 |------|------|
-| ⭐ Stars | 26,430 |
-| 🍴 Forks | 1,773 |
-| 📈 今日新增 | 483 stars |
+| ⭐ Stars | 29,623 |
+| 🍴 Forks | 2,116 |
+| 📈 今日新增 | 99 stars |
 | 💬 主要语言 | Python |
 | 📅 创建时间 | 2025-11-25 |
 
@@ -145,6 +145,28 @@ openai/skills 是 OpenAI 官方维护的 **Skills Catalog for Codex**——Codex
 - 连续第四日在榜（streak 特例更新），持续保持 Trending 曝光
 
 
+### 更新 4 — 2026 年 12 月 14 日（时隔三个多月再次上榜）
+
+**更新原因**：项目时隔三个多月（9 月 9 日 → 12 月 14 日）再次登上 GitHub Trending，Stars 26,430 → 29,623（+3,193），Forks 1,773 → 2,116（+343）。
+
+**最新动态**：
+- 仓库自 6 月 22 日宣布弃用（Deprecate skills repository，#496）后已停止功能更新，最后一次提交停留在 6 月 24 日的 skill installer 指引调整
+- 弃用不影响吸星：官方将用户导向 openai/plugins 插件目录，但本仓库作为 Agent Skills 范式的起源样本，三个多月仍净增 3,193 Star，今日单日 +99
+- 现象解读：Agent Skills 生态热度由社区侧（各类 awesome-skills、Karpathy Skills 等衍生项目）持续反哺，开发者溯源地访问推高本仓库数据
+
+**Star 数据**：
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|---|---|---|---|
+| 总 Stars | 26,430 | 29,623 | +3,193 |
+| 总 Forks | 1,773 | 2,116 | +343 |
+| 今日新增 | — | 99 stars | — |
+
+**核心变化概要**：
+- 已弃用仓库三个月净增 3,193 Star（+12.1%），「死了还在涨」印证 Agent Skills 已成为独立生态概念
+- 官方重心转向 openai/plugins，本仓库定位从活跃目录转为范式起源的参考样本
+- 第 5 次上榜
+
 ---
 
 ## 总结
@@ -152,5 +174,5 @@ OpenAI 官方 Codex 技能目录仓库，Agent Skills 浪潮在 OpenAI 阵营的
 
 ---
 
-*数据来源：GitHub 仓库 (openai/skills)，2026 年 9 月访问*
-*首次分析：2026 年 9 月 7 日 | 最近更新：2026 年 9 月 9 日*
+*数据来源：GitHub 仓库 (openai/skills)，2026 年 12 月访问*
+*首次分析：2026 年 9 月 7 日 | 最近更新：2026 年 12 月 14 日*
