@@ -84,12 +84,12 @@ Blue Cell 提供本地防御侧监控，配合 Offensive Vaccine 循环（attack
 
 | 指标 | 数值 |
 |------|------|
-| ⭐ Stars | 14,530 |
-| 🍴 Forks | 2,636 |
+| ⭐ Stars | 15,208 |
+| 🍴 Forks | 2,744 |
 | 📅 创建时间 | 2025-06-06 |
 | 🌐 主要语言 | Python |
 | 📝 许可证 | Apache-2.0 |
-| 🏆 Trending | 2026-12-05、2026-12-07 至 2026-12-10、2026-12-15 多次在榜（12-15 当日 +1,689 stars，居当日榜首） |
+| 🏆 Trending | 2026-12-05、2026-12-07 至 2026-12-10、2026-12-15 至 2026-12-16 多次在榜（12-16 当日 +678 stars，连续第二日在榜） |
 
 ---
 
@@ -202,7 +202,26 @@ Decepticon 是「AI 红队」赛道里少见的产品级开源项目：16 专家
 2. MCP findings graph 与 engagement workspace 解析两项核心链路修复落地
 3. runtime 升级前备份校验 + CLI 双向容错，工程可靠性持续加固
 
+### 更新 6 — 2026年12月16日（连续第二日在榜，第 7 次上榜）
+
+**更新原因**：连续第二日登上 GitHub Trending（第 7 次上榜），API 精确数据总 Stars 从 14,530 增至 15,208（+678），Forks 从 2,636 增至 2,744（+108）。
+
+**最新动态**：Decepticon 次日续居榜单，工程聚焦 findings 产物与交战状态链路：MCP 侧改为汇总规范化 findings/*.md 产物并修复 graph.json 从未落盘的问题（#1363）；findings 图谱改经 model_validate_json 加载并清除过期的 ROE_CONFIG_MISSING 状态（#1362）；engagement 工作区解析统一收敛到 run-state（#1360）；CLI 侧阻止已保存 Blue 会话无法重开时静默回退到 Red（#1347）；changelog 改为自动追加 Unreleased 条目（#1357）。
+
+**最新 Star 数据**：
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|------|----------|----------|------|
+| ⭐ Stars | 14,530 | 15,208 | +678 |
+| 🍴 Forks | 2,636 | 2,744 | +108 |
+
+**核心变化概要**：
+
+1. Stars 14,530 → 15,208（+678），连续第二日在榜，红队 Agent 赛道热度延续
+2. findings 产物汇总与 graph.json 落盘修复，MCP 集成链路补全
+3. Blue/Red 会话容错与 engagement run-state 收敛，工程可靠性持续加固
+
 ---
 
-*数据来源：GitHub 仓库 (BitterSecurity/Decepticon)，2026 年 12 月 15 日访问*
-*首次分析：2026 年 12 月 5 日 | 最近更新：2026 年 12 月 15 日*
+*数据来源：GitHub 仓库 (BitterSecurity/Decepticon)，2026 年 12 月 16 日访问*
+*首次分析：2026 年 12 月 5 日 | 最近更新：2026 年 12 月 16 日*
