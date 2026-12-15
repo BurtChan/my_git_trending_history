@@ -84,12 +84,12 @@ Blue Cell 提供本地防御侧监控，配合 Offensive Vaccine 循环（attack
 
 | 指标 | 数值 |
 |------|------|
-| ⭐ Stars | 9,645 |
-| 🍴 Forks | 1,869 |
+| ⭐ Stars | 14,530 |
+| 🍴 Forks | 2,636 |
 | 📅 创建时间 | 2025-06-06 |
 | 🌐 主要语言 | Python |
 | 📝 许可证 | Apache-2.0 |
-| 🏆 Trending | 2026-12-05、2026-12-07 至 2026-12-10 连续多日在榜（12-10 当日 +602 stars） |
+| 🏆 Trending | 2026-12-05、2026-12-07 至 2026-12-10、2026-12-15 多次在榜（12-15 当日 +1,689 stars，居当日榜首） |
 
 ---
 
@@ -183,7 +183,26 @@ Decepticon 是「AI 红队」赛道里少见的产品级开源项目：16 专家
 2. search session checkpoint core 与 Quantum compaction 持久化两项 runtime feat 落地
 3. 自托管 Web workspace 文档预览，PR 回归证据流程建立
 
+### 更新 5 — 2026年12月15日（再次登上 Trending，第 6 次上榜）
+
+**更新原因**：再次登上 GitHub Trending 并居当日榜首（第 6 次上榜），API 精确数据总 Stars 从 9,645 增至 14,530（+4,885），Forks 从 1,869 增至 2,636（+767）。时隔 5 天回归榜单即爆发，parser 快照口径单日 +1,689 stars。
+
+**最新动态**：主干方面，12 月 15 日单日合入 8 项以上修复与改进：MCP findings graph 修复（graph.json 未写入、改用 model_validate_json 加载、剔除过期 ROE_CONFIG_MISSING，#1362/#1363）；engagement workspace 解析统一收敛到 run-state（#1360）；runtime 升级前文件备份与校验（#1346）；CLI 双向容错——保存的 Blue 会话无法重开时禁止回退 Red（#1347）、/mode blue 在 autobot graph 未注册时快速失败（#1339）；middleware 递归限制改为按 graph superstep 结构推导（#1348）。v2.2.2（10 月 28 日）之后仍无新 release，增长由红队 Agent 赛道热度与高频迭代共同驱动。
+
+**最新 Star 数据**：
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|------|----------|----------|------|
+| ⭐ Stars | 9,645 | 14,530 | +4,885 |
+| 🍴 Forks | 1,869 | 2,636 | +767 |
+
+**核心变化概要**：
+
+1. Stars 9,645 → 14,530（+4,885），5 天跨越 1 万关口冲上 1.45 万，重回 Trending 当日榜首
+2. MCP findings graph 与 engagement workspace 解析两项核心链路修复落地
+3. runtime 升级前备份校验 + CLI 双向容错，工程可靠性持续加固
+
 ---
 
-*数据来源：GitHub 仓库 (BitterSecurity/Decepticon)，2026 年 12 月 10 日访问*
-*首次分析：2026 年 12 月 5 日 | 最近更新：2026 年 12 月 10 日*
+*数据来源：GitHub 仓库 (BitterSecurity/Decepticon)，2026 年 12 月 15 日访问*
+*首次分析：2026 年 12 月 5 日 | 最近更新：2026 年 12 月 15 日*
