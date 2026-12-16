@@ -4,7 +4,7 @@
 
 - **项目名称**: Claude Code Best Practice
 - **GitHub**: [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
-- **Stars**: 32,172 | **Forks**: 2,945
+- **Stars**: 70,905 | **Forks**: 7,002
 - **许可证**: MIT
 - **语言**: HTML / Markdown（知识库项目）
 - **作者**: shanraisshan（Claude Community Ambassador, Claude Certified Architect）
@@ -173,9 +173,40 @@ Command（触发）-> Agent（执行）-> Skill（知识注入）
 - **claude-code-hooks** — Claude Code 的 Hook 集合
 - **codex-cli-best-practice** — OpenAI Codex CLI 的最佳实践
 - **codex-cli-hooks** — Codex CLI 的 Hook 集合
+## 📋 更新记录
+
+### 更新 1 — 2026年12月17日
+
+**更新原因**：时隔约 8 个月再次登上 GitHub Trending（第 2 次上榜），Star 数从 32,172 增长至 70,905（+38,733，+120%）；Forks 从 2,945 增长至 7,002（+4,057）。
+
+**最新动态**：
+- 知识库保持高频迭代：12 月 16 日发布 v2.1.348，新增 /buddy 命令并更新 /review 签名与 /plan、/design-login 描述
+- drift-check 机制持续运转：当日追加 2026-12-16 漂移检查条目，官方命令/配置变化可被社区及时追踪
+- 仓库 Last Updated 徽章更新至 Dec 16, 2026，社区维护活跃度未减
+
+**Star 数据**：
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|---|---|---|---|
+| 总 Stars | 32,172 | 70,905 | +38,733 |
+| 总 Forks | 2,945 | 7,002 | +4,057 |
+| 今日新增 | — | 160 | — |
+
+**核心变化概要**：
+
+- Star 32,172 → 70,905（+38,733，+120%），8 个月翻倍再翻一倍，是 Claude Code 生态渗透率最直观的度量
+- 新增 /buddy 命令与 subagents drift 追踪，知识库与 Claude Code 官方功能保持同步演进
+- 时隔 8 个月重登 Trending 说明其作为生态「百科全书」的长期参考价值仍在被新用户发现
+
+
 
 ---
 
 ## 一句话总结
 
-> Claude Code Best Practice 是一个**社区驱动的 Claude Code 百科全书式知识库**（32k+ Stars），由 Claude Community Ambassador shanraisshan 维护，系统整理了核心概念定义、69 条来自创始团队的实用技巧、10 大开发工作流横向对比、编排架构模式、beta 功能追踪和深度专题报告，是 Claude Code 用户从入门到精通的必备参考资料。
+> Claude Code Best Practice 是一个**社区驱动的 Claude Code 百科全书式知识库**（70k+ Stars），由 Claude Community Ambassador shanraisshan 维护，系统整理了核心概念定义、69 条来自创始团队的实用技巧、10 大开发工作流横向对比、编排架构模式、beta 功能追踪和深度专题报告，是 Claude Code 用户从入门到精通的必备参考资料。
+
+---
+
+*数据来源：GitHub 仓库 (shanraisshan/claude-code-best-practice)，2026 年 12 月 17 日访问*
+*首次分析：2026 年 4 月 10 日 | 最近更新：2026 年 12 月 17 日*

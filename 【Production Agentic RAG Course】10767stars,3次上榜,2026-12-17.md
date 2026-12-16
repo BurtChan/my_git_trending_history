@@ -99,9 +99,9 @@ Production Agentic RAG Course 是由 jamwithai 团队打造的**高质量实战�
 
 | 指标 | 数值 |
 |------|------|
-| ⭐ 总 Star 数 | 9,289 |
-| 🍴 Fork 数 | 2,057 |
-| 📈 今日新增 Star | 192 |
+| ⭐ 总 Star 数 | 10,767 |
+| 🍴 Fork 数 | 2,340 |
+| 📈 今日新增 Star | 170 |
 | 📅 创建时间 | 2025-04-08 |
 | 📝 主要语言 | Python |
 | 📄 许可证 | MIT |
@@ -130,6 +130,30 @@ Production Agentic RAG Course 是由 jamwithai 团队打造的**高质量实战�
 - Star 6,231 → 9,289（+3,058），4 个月增长 49%，Agentic RAG 热潮带动课程回榜
 - Week 7 的 LangGraph Agentic RAG + Telegram Bot 是当前最大增量看点
 - 生产化路径（监控、缓存、测试、CI）仍是课程区别于普通教程的核心差异化
+### 更新 2 — 2026 年 12 月 17 日（时隔 75 天再次登上 Trending）
+
+**更新原因**：时隔 75 天再次登上 GitHub Trending（第 3 次上榜），Star 数从 9,289 增长至 10,767（+1,478，+16%）；Forks 从 2,057 增长至 2,340（+283）。
+
+**最新动态**：
+- 课程主体保持稳定：最近合入的提交为社区 PR 维护（移除 parse_pdf 中不必要的 async、Week 1 环境搭建修复等）
+- 最新 release 仍为 Week 7.0「Agentic RAG with LangGraph and Telegram Bot」，Agentic RAG 内容是当前最大增量看点
+- 星标增长主要由 Agentic RAG 学习热潮带动，课程被广泛作为生产级 RAG 教学参考
+
+**Star 数据**：
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|---|---|---|---|
+| ⭐ 总 Star 数 | 9,289 | 10,767 | +1,478 |
+| 🍴 Fork 数 | 2,057 | 2,340 | +283 |
+| 📈 今日新增 Star | 192 | 170 | — |
+
+**核心变化概要**：
+
+- 时隔 75 天重登 Trending，Agentic RAG 概念持续升温带动课程长尾增长（+16%）
+- 社区以 PR 修复与场景实践参与为主，课程内容本身已进入稳定维护期
+- Week 7 的 LangGraph + Telegram Bot 组合仍是学习者构建对话式 RAG 应用的首选路径
+
+
 
 ---
 
@@ -139,5 +163,5 @@ Production Agentic RAG Course 是目前 GitHub 上最全面、最贴近实战的
 
 ---
 
-*数据来源：GitHub 仓库 (jamwithai/production-agentic-rag-course)，2026 年 10 月访问*
-*首次分析：2026 年 6 月 | 最近更新：2026 年 10 月 3 日*
+*数据来源：GitHub 仓库 (jamwithai/production-agentic-rag-course)，2026 年 12 月 17 日访问*
+*首次分析：2026 年 6 月 | 最近更新：2026 年 12 月 17 日*
