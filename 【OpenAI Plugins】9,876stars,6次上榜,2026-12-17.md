@@ -90,9 +90,9 @@ Netlify 插件支持自动化部署流水线；Remotion 插件支持用代码生
 
 | 指标 | 数值 |
 |------|------|
-| GitHub Stars | 8,853 |
-| Forks | 1,169 |
-| 今日新增 Stars | +2,722 |
+| GitHub Stars | 9,876 |
+| Forks | 1,248 |
+| 今日新增 Stars | +1,023 |
 | 主语言 | JavaScript |
 | 许可证 | 未声明 |
 | 创建时间 | 2026-03-04 |
@@ -198,9 +198,28 @@ Netlify 插件支持自动化部署流水线；Remotion 插件支持用代码生
 2. 安全类插件密集上架：Daybreak local security / Red Team、Stack Overflow for Agents
 3. Forks 823 → 1,169（+346），派生与集成活跃度同步回升
 
+---
+
+### 更新 5 — 2026年12月17日（再次登上 Trending，第 6 次上榜）
+
+**更新原因**：再次登上 GitHub Trending（第 6 次上榜），API 精确数据总 Stars 从 8,853 增至 9,876（+1,023），今日新增 1,023 Stars。
+
+**最新动态**：12 月 14 日安全类插件继续扩充：Daybreak local security skills 上架 Codex API-key 目录（#450），Data Analytics 与 Product Design 原型依赖同步更新（#444）。12 月 10 日 Stack Overflow for Agents 加入 API-key 插件市场（#428），12 月 9 日 Daybreak Red Team 上架（#441）。Forks 从 1,169 增至 1,248（+79），安全与数据类插件生态持续扩张。
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+| --- | --- | --- | --- |
+| GitHub Stars | 8,853 | 9,876 | +1,023 |
+| Forks | 1,169 | 1,248 | +79 |
+
+**核心变化概要**：
+1. 时隔一天重回榜单，+1,023 Stars，回归热度延续
+2. 安全类插件密集上架：Daybreak local security / Red Team、Stack Overflow for Agents
+3. Forks 1,169 → 1,248（+79），派生与集成生态持续扩张
+
+
 ## 总结
 
-OpenAI Plugins 仓库是 Codex AI 编码代理插件生态的官方参考实现，标志着 OpenAI 将 Codex 从编码工具推向更广阔的知识工作领域。插件系统的设计理念强调模块化、可组合和可复用——通过清单文件、技能工作流、MCP 集成和子代理等组件，开发者可以为 Codex 定制专属能力。当前仓库已收录涵盖 Figma 设计、Notion 协作、iOS/macOS/Web 全平台开发、Expo 跨平台、Netlify 部署、Remotion 视频和 Google Slides 演示等场景的插件示例，单日新增 2,722 Star 的回归热度反映出社区对 AI 代理插件化趋势的强烈关注。尽管许可证尚未声明，但作为 OpenAI 官方出品，该仓库对理解 AI 编码代理的未来发展方向具有重要的参考价值。
+OpenAI Plugins 仓库是 Codex AI 编码代理插件生态的官方参考实现，标志着 OpenAI 将 Codex 从编码工具推向更广阔的知识工作领域。插件系统的设计理念强调模块化、可组合和可复用——通过清单文件、技能工作流、MCP 集成和子代理等组件，开发者可以为 Codex 定制专属能力。当前仓库已收录涵盖 Figma 设计、Notion 协作、iOS/macOS/Web 全平台开发、Expo 跨平台、Netlify 部署、Remotion 视频和 Google Slides 演示等场景的插件示例，单日新增 1,023 Star 的回归热度反映出社区对 AI 代理插件化趋势的强烈关注。尽管许可证尚未声明，但作为 OpenAI 官方出品，该仓库对理解 AI 编码代理的未来发展方向具有重要的参考价值。
 
 *数据来源：GitHub 仓库 (openai/plugins)，2026 年 12 月 15 日访问*
-*首次分析：2026 年 6 月 | 最近更新：2026 年 12 月 15 日*
+*首次分析：2026 年 6 月 | 最近更新：2026 年 12 月 17 日*
