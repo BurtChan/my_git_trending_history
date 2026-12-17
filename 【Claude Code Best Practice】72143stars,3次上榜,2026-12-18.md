@@ -4,7 +4,7 @@
 
 - **项目名称**: Claude Code Best Practice
 - **GitHub**: [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
-- **Stars**: 70,905 | **Forks**: 7,002
+- **Stars**: 72,143 | **Forks**: 7,083
 - **许可证**: MIT
 - **语言**: HTML / Markdown（知识库项目）
 - **作者**: shanraisshan（Claude Community Ambassador, Claude Certified Architect）
@@ -199,6 +199,29 @@ Command（触发）-> Agent（执行）-> Skill（知识注入）
 - 时隔 8 个月重登 Trending 说明其作为生态「百科全书」的长期参考价值仍在被新用户发现
 
 
+### 更新 2 — 2026年12月18日
+
+**更新原因**：连续第二日登上 GitHub Trending（第 3 次上榜），Star 数从 70,905 增长至 72,143（+1,238）；Forks 从 7,002 增长至 7,083（+81）。
+
+**最新动态**：
+- 仓库最新提交仍停留在 12 月 16 日的 v2.1.348（新增 /buddy 命令），本轮上榜主要由社区关注驱动而非新内容发布
+- drift-check 机制与 Last Updated 徽章保持日更节奏，知识库与 Claude Code 官方功能演进同步
+- Forks 持续增长（7,002 → 7,083），社区派生与本地化实践活跃
+
+**Star 数据**：
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|---|---|---|---|
+| 总 Stars | 70,905 | 72,143 | +1,238 |
+| 总 Forks | 7,002 | 7,083 | +81 |
+| 今日新增 | 160 | 1,270 | — |
+
+**核心变化概要**：
+
+- 连续第二日在榜，单日 +1,238，突破 72K Stars
+- 无新版本发布仍稳定吸粉，印证其作为 Claude Code 生态「百科全书」的长尾参考价值
+- Forks +81，社区实践派生持续
+
 
 ---
 
@@ -208,5 +231,5 @@ Command（触发）-> Agent（执行）-> Skill（知识注入）
 
 ---
 
-*数据来源：GitHub 仓库 (shanraisshan/claude-code-best-practice)，2026 年 12 月 17 日访问*
-*首次分析：2026 年 4 月 10 日 | 最近更新：2026 年 12 月 17 日*
+*数据来源：GitHub 仓库 (shanraisshan/claude-code-best-practice)，2026 年 12 月 18 日访问*
+*首次分析：2026 年 4 月 10 日 | 最近更新：2026 年 12 月 18 日*
