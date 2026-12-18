@@ -10,7 +10,7 @@
 ## 项目概述
 Unity Catalog 是业界唯一的「通用数据与 AI 目录」：一个开放、多模态的元数据管理平面，统一治理表格数据、非结构化文件、函数与 AI 模型资产。它起源于 Databricks 开源的 Unity Catalog，现为 LF AI & Data 基金会沙箱项目（Linux 基金会旗下），由 AWS、Google Cloud、Microsoft Azure、NVIDIA、dbt Labs、DuckDB、LangChain、LlamaIndex、Salesforce、Starburst 等数十家厂商共同支持。
 
-其定位是打破「元数据被特定引擎/平台锁定」的格局：通过 OpenAPI 规范与开源实现，兼容 Apache Hive Metastore API 与 Apache Iceberg REST Catalog API，让任何符合开放标准的计算引擎都能读写同一份目录。2024 年 6 月创建，累计 3,700+ Stars，近期因 Iceberg/Delta 生态融合与企业级目录需求再次登上 Trending。
+其定位是打破「元数据被特定引擎/平台锁定」的格局：通过 OpenAPI 规范与开源实现，兼容 Apache Hive Metastore API 与 Apache Iceberg REST Catalog API，让任何符合开放标准的计算引擎都能读写同一份目录。2024 年 6 月创建，累计 3,900+ Stars，近期因 Iceberg/Delta 生态融合与企业级目录需求再次登上 Trending。
 
 ---
 
@@ -71,12 +71,32 @@ API 以 OpenAPI YAML 为单一事实源，服务端数据模型与客户端 SDK 
 ## Star 数据
 | 指标 | 数值 |
 |------|------|
-| 总 Stars | 3,785 |
-| 总 Forks | 742 |
-| 今日新增 Stars | 137 |
-| Open Issues | 555 |
+| 总 Stars | 3,963 |
+| 总 Forks | 752 |
+| 今日新增 Stars | 178 |
+| Open Issues | 558 |
 | 语言 | Java |
 | 创建时间 | 2024-06-13 |
+## 📋 更新记录
+
+### 更新 1 — 2026年12月19日
+
+**更新原因**：项目再次登上 GitHub Trending（连续第二天在榜），Star 数较昨日快照增长 178。
+
+**最新动态**：Unity Catalog 作为 LF AI & Data 基金会中立的「通用数据与 AI 目录」，热度延续。Apache Iceberg REST Catalog 与 Delta Lake 生态融合持续加速，围绕它的连接器生态（Spark、DuckDB、LangChain、LlamaIndex 等）不断扩张；AWS、Google Cloud、Microsoft Azure、NVIDIA、dbt Labs 等数十家厂商共同支持的开源治理模式，正成为企业级 AI 资产元数据治理的事实候选标准。
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|------|----------|----------|------|
+| 总 Stars | 3,785 | 3,963 | +178 |
+| 总 Forks | 742 | 752 | +10 |
+| 今日新增 Stars | 137 | 178 | +41 |
+| Open Issues | 555 | 558 | +3 |
+
+**核心变化概要**：
+1. Star 总数突破 3,900（现 3,963），连续第二天登上 Trending，开放元数据标准之争热度延续。
+2. Fork 数增至 752，连接器与引擎集成生态持续扩张。
+3. Open Issues 微升至 558，社区活跃度高，核心团队响应仍跟得上。
+
 
 ---
 
@@ -86,3 +106,4 @@ Unity Catalog 用开放 API + 基金会中立治理的方式，把表、文件�
 ---
 
 *数据来源：GitHub 仓库 (unitycatalog/unitycatalog)，2026 年 12 月访问*
+*首次分析：2026 年 12 月 18 日 | 最近更新：2026 年 12 月 19 日*
