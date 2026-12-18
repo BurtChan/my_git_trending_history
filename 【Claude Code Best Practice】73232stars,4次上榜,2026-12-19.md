@@ -4,7 +4,7 @@
 
 - **项目名称**: Claude Code Best Practice
 - **GitHub**: [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
-- **Stars**: 72,143 | **Forks**: 7,083
+- **Stars**: 73,232 | **Forks**: 7,131
 - **许可证**: MIT
 - **语言**: HTML / Markdown（知识库项目）
 - **作者**: shanraisshan（Claude Community Ambassador, Claude Certified Architect）
@@ -223,6 +223,29 @@ Command（触发）-> Agent（执行）-> Skill（知识注入）
 - Forks +81，社区实践派生持续
 
 
+### 更新 3 — 2026年12月19日
+
+**更新原因**：连续第三日登上 GitHub Trending（第 4 次上榜），Star 数从 72,143 增长至 73,232（+1,089）；Forks 从 7,083 增长至 7,131（+48）。
+
+**最新动态**：
+- 知识库同步至 Claude Code 官方 v2.1.352：新增 /notifications 与 /project 命令、移除 /design 命令，报告徽章与描述全面刷新
+- Eval Builder 与 Share Sessions 行、AGENTS.md Memory Location 说明新增，drift-check 机制保持日更节奏（当日 3 项自动应用）
+- Forks 持续增长（7,083 → 7,131），社区派生与本地化实践活跃
+
+**Star 数据**：
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|---|---|---|---|
+| 总 Stars | 72,143 | 73,232 | +1,089 |
+| 总 Forks | 7,083 | 7,131 | +48 |
+| 今日新增 | 1,270 | 1,089 | — |
+
+**核心变化概要**：
+
+- 连续第三日在榜，单日 +1,089，逼近 73.3K Stars
+- 官方命令面板变动（新增 /notifications、/project，移除 /design）当日即同步入库，跟版速度仍是核心卖点
+- Forks +48，社区实践派生持续
+
 ---
 
 ## 一句话总结
@@ -231,5 +254,5 @@ Command（触发）-> Agent（执行）-> Skill（知识注入）
 
 ---
 
-*数据来源：GitHub 仓库 (shanraisshan/claude-code-best-practice)，2026 年 12 月 18 日访问*
-*首次分析：2026 年 4 月 10 日 | 最近更新：2026 年 12 月 18 日*
+*数据来源：GitHub 仓库 (shanraisshan/claude-code-best-practice)，2026 年 12 月 19 日访问*
+*首次分析：2026 年 4 月 10 日 | 最近更新：2026 年 12 月 19 日*
