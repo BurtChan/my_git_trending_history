@@ -12,7 +12,7 @@ PhysicsNeMo（前身为 Modulus/Modulus-core）是 NVIDIA 开源的物理机器�
 
 框架覆盖 CFD（外部空气动力学、数据中心散热）、气象（GraphCast/Pangu/StormCast 等全球与区域预报）、结构力学（碰撞仿真代理模型）、地球物理（全波形反演）、医疗（心血管血流、脑异常检测）、增材制造等十余个物理领域，每个领域都有官方可运行 recipe。2026 年的 v2.0 大版本引入了 `ShardTensor` 域并行——把单个高分辨率物理样本切分到多 GPU，与 DDP/FSDP2 正交组合——并配套 GPU 原生 Mesh 库与迁移指南。
 
-作为 NVIDIA Earth-2 气象 AI 战略与 CAE 代理模型布局的核心开源组件，累计 3,600+ Stars，1,290+ commits，近期因 v2.0 与系列论文发布登上 Trending。
+作为 NVIDIA Earth-2 气象 AI 战略与 CAE 代理模型布局的核心开源组件，累计 3,700+ Stars，1,290+ commits，近期因 v2.0 与系列论文发布登上 Trending。
 
 ---
 
@@ -74,12 +74,38 @@ SciML 研究者用统一框架复现论文模型（含引用清单），教学�
 ## Star 数据
 | 指标 | 数值 |
 |------|------|
-| 总 Stars | 3,630 |
-| 总 Forks | 885 |
+| 总 Stars | 3,763 |
+| 总 Forks | 890 |
 | 今日新增 Stars | 37 |
-| Open Issues | 149 |
+| Open Issues | 152 |
 | 语言 | Python |
 | 创建时间 | 2023-01-26 |
+
+
+## 📋 更新记录
+
+### 更新 1 — 2026年12月19日（第 2 次上榜）
+
+**更新原因**：再次登上 GitHub Trending（第 2 次上榜），Star 数从 3,630 增长至 3,763（+133）；Forks 从 885 增长至 890（+5）。
+
+**最新动态**：
+- physicsnemo.mesh 启动独立化：锁定迁移至 NVIDIA/physicsnemo-mesh（#2468），mesh knn/sdf/fps 算子迁移到 physicsnemo-ops（pno-ops，#2463）
+- 以 physicsnemo-ops kNN 替代 cuML kNN 并移除 cuML 依赖（#2460），GPU 内核栈进一步自洽
+- 最新稳定版本仍为 v2.3.0（11 月 21 日发布，含统一外部空气动力学 recipe 与实验性 SMART 配置）
+
+**Star 数据**：
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|------|----------|----------|------|
+| 总 Stars | 3,630 | 3,763 | +133 |
+| 总 Forks | 885 | 890 | +5 |
+| 今日新增 | — | 37 | — |
+
+**核心变化概要**：
+
+- Star 3,630 → 3,763（+133），连续两日在榜，Physics-AI 框架关注度随 v2.3 生态动作回升
+- mesh 子库独立化 + cuML 依赖移除，框架模块边界与依赖栈持续收紧
+- NVIDIA 官方维护节奏稳定，SciML 工业化路径（Earth-2/CAE 代理）长期看多
 
 ---
 
@@ -89,3 +115,4 @@ PhysicsNeMo 是当前开源 Physics-AI 领域覆盖面与工程完成度最高�
 ---
 
 *数据来源：GitHub 仓库 (NVIDIA/physicsnemo)，2026 年 12 月访问*
+*首次分析：2026 年 12 月 18 日 | 最近更新：2026 年 12 月 19 日*
