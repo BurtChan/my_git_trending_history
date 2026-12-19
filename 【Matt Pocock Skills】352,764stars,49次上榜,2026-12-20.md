@@ -81,7 +81,7 @@ Matt Pocock 将多年 TypeScript 咨询和教学经验凝练为这些技能，�
 技能之间可以自由组合，例如先用 `/grill-with-docs` 对齐需求，再用 `/tdd` 编写代码，最后用 `/handoff` 交接——形成完整的工程工作流。
 
 ### 社区影响力巨大
-351.7K+ Stars，被 Medium、Substack 等平台广泛讨论，成为 AI 编码技能的标杆项目。
+352.7K+ Stars，被 Medium、Substack 等平台广泛讨论，成为 AI 编码技能的标杆项目。
 
 ---
 
@@ -105,9 +105,9 @@ Matt Pocock 将多年 TypeScript 咨询和教学经验凝练为这些技能，�
 
 | 指标 | 数值 |
 |------|------|
-| **总 Stars** | 351,732 |
-| **总 Forks** | 29,821 |
-| **今日新增 Stars** | +1,229 |
+| **总 Stars** | 352,764 |
+| **总 Forks** | 29,918 |
+| **今日新增 Stars** | +1,032 |
 | **许可证** | MIT |
 | **主要语言** | Shell |
 | **Watchers** | 529 |
@@ -1342,9 +1342,28 @@ Matt Pocock Skills 在 8 月下旬离榜一周后强势回榜，一周内星数�
 2. wizard .env 容错规则落地，配置引导体验更稳健
 3. Forks 29,717 → 29,821（+104），生态采用持续增长
 
+---
+
+### 更新 48 — 2026 年 12 月 20 日（连续第六日在榜）
+
+**更新原因**：连续第六日登上 GitHub Trending（第 49 次上榜），API 精确数据总 Stars 从 351,732 增至 352,764（+1,032），Forks 从 29,821 增至 29,918（+97）。
+
+**最新动态**：GitLab 模板新增 glab mr note create 技能（#1629），GitLab 工作流覆盖继续扩展；wayfinder 规则收紧——「地图直到 Not yet specified 清空才算完成」（#1621）、「research ticket 始终阻塞 grilling ticket」（#1620）；wizard 的 .env 容错规则（#1504）落地次日。Open Issues 229 → 227，社区议题持续净消化。
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+| --- | --- | --- | --- |
+| 总 Stars | 351,732 | 352,764 | +1,032 |
+| 总 Forks | 29,821 | 29,918 | +97 |
+| Open Issues | 229 | 227 | -2 |
+
+**核心变化概要**：
+1. 连续第六日在榜，单日 +1,032，总 Star 达 35.28 万
+2. GitLab glab 技能补齐 + wayfinder 完成度规则收紧，工程严谨性持续加码
+3. Open Issues 229 → 227（-2），连续净消化，维护健康度良好
+
 ## 总结
 
-Matt Pocock Skills 是**AI 编码技能领域的标杆项目**，351.7K+ Stars。它由 TypeScript 社区知名教育者 Matt Pocock 创建，包含 20+ 个精心设计的技能，覆盖需求对齐、测试驱动开发、调试、架构改进等全流程，旨在将 AI 编码助手从 "vibe coding" 提升为真正的工程实践。技能可通过 npx 一键安装，支持主流 AI 编码工具。
+Matt Pocock Skills 是**AI 编码技能领域的标杆项目**，352.7K+ Stars。它由 TypeScript 社区知名教育者 Matt Pocock 创建，包含 20+ 个精心设计的技能，覆盖需求对齐、测试驱动开发、调试、架构改进等全流程，旨在将 AI 编码助手从 "vibe coding" 提升为真正的工程实践。技能可通过 npx 一键安装，支持主流 AI 编码工具。
 
 ---
 
@@ -1353,4 +1372,4 @@ Matt Pocock Skills 是**AI 编码技能领域的标杆项目**，351.7K+ Stars�
 ---
 
 *数据来源：GitHub 仓库 (mattpocock/skills)，2026 年 12 月访问*
-*首次分析：2026 年 5 月 | 最近更新：2026 年 12 月 19 日*
+*首次分析：2026 年 5 月 | 最近更新：2026 年 12 月 20 日*
