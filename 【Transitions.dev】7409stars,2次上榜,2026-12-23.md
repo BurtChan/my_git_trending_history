@@ -66,9 +66,31 @@ transitions-ui-generation 让页面元素呈现「AI 正在逐个绘制」的过
 ## Star 数据
 | 指标 | 数值 |
 |------|------|
-| 总 Stars | 7,199 |
-| 总 Forks | 349 |
+| 总 Stars | 7,409 |
+| 总 Forks | 354 |
 | 今日新增 | +110 |
+
+
+## 📋 更新记录
+
+### 更新 1 — 2026 年 12 月 23 日（连续第二天在榜）
+
+**更新原因**：项目连续第二天登上 GitHub Trending（第 2 次上榜），总 Stars 从 7,199 增至 7,409（**+210**，API 口径）。
+
+**最新动态**：12 月 20 日合并两个功能 PR：Skills 页面改版上线五张技能卡片与详情页，把「设计系统动效」作为 skill 正式交付；Pro skill 经 CLI 安装时现包含全库（Free + Pro）配方，Pro skill bundles 转为免费（#79）。Agent 分发形态持续加码，带动单日 +210。
+
+**最新 Star 数据**：
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|------|------|------|------|
+| 总 Stars | 7,199 | 7,409 | +210 |
+| 总 Forks | 349 | 354 | +5 |
+
+**核心变化概要**：
+
+- 连续第二天在榜，单日 +210，累计 7.4K Stars
+- Skills 页面五卡片改版 + Pro skill CLI 全量安装（bundles 免费），Agent 分发持续强化
+- 今日页面显示 110 stars today（trending 快照口径），API 口径净增 210
 
 ---
 
@@ -78,3 +100,5 @@ Transitions.dev 把「精挑细选的 CSS 动效」做成了网站、CLI、Agent
 ---
 
 *数据来源：GitHub 仓库 (Jakubantalik/transitions.dev)，2026 年 12 月访问*
+
+*首次分析：见文件头部 | 最近更新：2026 年 12 月 23 日*
