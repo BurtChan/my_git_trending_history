@@ -1,0 +1,80 @@
+# Reverse API Engineer 项目分析
+
+## 项目名称
+**Reverse API Engineer (RAE)** — 把任意网站反向工程成带类型的 API 客户端：浏览一次，得到可直接使用的代码
+- **GitHub**: [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
+- **许可证**: MIT
+- **语言**: Python | **创建**: 2025-12-23 | **PyPI**: reverse-api-engineer
+
+---
+
+## 项目概述
+前端工程师对接一个没有公开 API 的网站时，标准流程是打开 DevTools、逐个复制 cURL、再手工拼装客户端——RAE 把这条流水线完全自动化了。它的工作机制分四步：给出网站与目标（如「抓取所有 Apple 职位」）→ 浏览器访问站点（你手动开或让 AI Agent 开）→ 网络流量被捕获为 HAR 文件 → 配置的 LLM 阅读流量，直接产出可运行的 API 客户端代码。
+
+生成目标覆盖 Python、JavaScript、TypeScript、Go、Java、C#、PHP、Ruby、C、PowerShell 十种语言，且产出的客户端是「带类型的」（typed），不是松散的请求脚本。RAE Desktop 版本演示了把 Airbnb 搜索页变成返回 18 条纽约房源（含价格与评分）的 Python 客户端，全程无需人工介入。
+
+项目深谙当前 AI 编码工作流的分发之道：一条 `npx skills add kalil0321/reverse-api-engineer` 即可让 Claude Code、Codex、Cursor、OpenCode 学会驱动 RAE CLI，Agent 自主完成「网站→客户端」的闭环。今日 +341 stars、累计 6.9K，是这个「AI + 爬虫工程」交叉细分里上升最快的工具。
+
+---
+
+## 核心功能
+| 功能 | 说明 |
+|------|------|
+| HAR 流量捕获 | 浏览器访问期间的完整网络流量存为 HAR |
+| LLM 生成客户端 | 模型读取 HAR 后生成 10 种语言的带类型客户端 |
+| Agent 模式（默认） | 经 Playwright/CDP 的 browser MCP 或 agent-browser CLI 捕获，无需额外 Python 依赖 |
+| 手动模式 | 本地 Playwright 驱动浏览器（`[manual]` extra），人来操作 |
+| 编码 Agent 集成 | 官方 skill 可装进 Claude Code / Codex / Cursor / OpenCode |
+| RAE Desktop | 桌面版：搜索页一键变客户端并直接运行验证 |
+
+---
+
+## 技术栈
+| 组件 | 技术 |
+|------|------|
+| 核心 | Python 3.11+（uv tool / pip 安装） |
+| 浏览器驱动 | Node.js browser MCP（Playwright / Chrome DevTools）或 Playwright |
+| 代码生成 | 可配置 LLM 阅读 HAR 生成 typed client |
+| 分发 | PyPI + npm skills 生态（npx skills add） |
+
+---
+
+## 项目亮点
+### 1. 「网站即 API」的范式转换
+不逆向私有协议、不伪造请求头，而是从站点真实使用的端点出发生成客户端——所得代码与站点行为天然一致，维护成本低。
+
+### 2. 语言覆盖罕见地宽
+十种目标语言在同类工具中几乎绝无仅有，后端老系统（Java/C#/PHP）团队同样受益。
+
+### 3. 为 Agent 时代而设计
+skill 分发 + Agent 模式让它成为「AI 编码代理的工具箱成员」，而非孤立 CLI——这正是 2026 年工具类项目起量的标准路径。
+
+---
+
+## 应用场景
+### 1. 无公开 API 的数据集成
+内部系统、招聘页、电商搜索页等快速变成可编程接口。
+### 2. 竞品/市场数据采集
+合法范围内的公开页面数据结构化抓取，替代脆弱的自写爬虫。
+### 3. 联调前的 Mock 数据管道
+下游团队在上游 API 就绪前，用对方网站行为生成真实感数据客户端。
+### 4. Agent 自主研究任务
+让编码 Agent 自行「上网取数」，RAE 提供客户端生成能力。
+
+---
+
+## Star 数据
+| 指标 | 数值 |
+|------|------|
+| 总 Stars | 6,891 |
+| 总 Forks | 725 |
+| 今日新增 | +341 |
+
+---
+
+## 总结
+RAE 用「HAR 捕获 + LLM 生成」把最烦人的网站对接工作压缩成一句话指令，十语言 typed client 输出加上编码 Agent skill 生态的原生集成，使它成为 AI 时代数据采集与集成工具的标杆样本。
+
+---
+
+*数据来源：GitHub 仓库 (kalil0321/reverse-api-engineer)，2026 年 12 月访问*
