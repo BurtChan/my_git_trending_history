@@ -12,7 +12,7 @@ Google Skills 是 Google 官方维护的 Agent Skills 仓库，为 Google 产品
 
 仓库通过 `npx skills add google/skills` 安装，内含的技能覆盖：Google Cloud 入门（认证、基础搭建、上云引导）、多产品解决方案技能（云架构工作流、跨云数据分析、无边界开放数据湖仓、AI 代理构建部署、数据科学工作流）等，还提供面向 Antigravity CLI 的插件安装方式。
 
-项目创建于 2026 年 3 月底，已积累 22,698 Star，2026 年 11 月连续多日登榜。与 Anthropic 的 skills、mattpocock/skills 等并列，是"大厂抢注 Agent Skills 生态"浪潮的代表作之一。
+项目创建于 2026 年 3 月底，已积累 27,134 Star，2026 年 11 月连续多日登榜。与 Anthropic 的 skills、mattpocock/skills 等并列，是"大厂抢注 Agent Skills 生态"浪潮的代表作之一。
 
 ---
 
@@ -68,9 +68,9 @@ Google 亲自维护，技能内容与 GCP 真实产品（认证、数据、Agent
 ## Star 数据
 | 指标 | 数值 |
 |------|------|
-| ⭐ 总 Stars | 26,523 |
-| 🍴 总 Forks | 2,224 |
-| 今日新增 | +109 |
+| ⭐ 总 Stars | 27,134 |
+| 🍴 总 Forks | 2,257 |
+| 今日新增 | +611 |
 
 ---
 
@@ -240,12 +240,31 @@ Google Skills 时隔近两个月再次登上 Trending，总星从 17,139 大幅�
 2. GCP 认证/架构/数据平台技能包继续扩充，企业侧采用加深
 3. 第 9 次上榜，谷歌主导的技能生态卡位获得长期验证
 
+### 更新 9 — 2026年12月24日（第 10 次上榜）
+
+第 10 次登上 Trending，Star 总量站上 27K。
+
+- Stars 26,523 → 27,134（+611）
+- Forks 2,224 → 2,257（+33）
+- 本次在榜单日新增 +611
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+| --- | --- | --- | --- |
+| ⭐ 总 Stars | 26,523 | 27,134 | +611 |
+| 🍴 总 Forks | 2,224 | 2,257 | +33 |
+
+**核心变化概要**：
+
+1. 修复 Cloud Monitoring 与告警技能中的三处矛盾描述，`*-troubleshooting` 加入 google-cloud-developer 目录路由规则
+2. index.json 列出各技能文件清单并支持绕过 GitHub API 直接下载完整技能包，分发链路更稳
+3. 新增对称跨技能移交路由（transition directly to <skill>），第 10 次上榜验证官方技能库长期热度
+
 ---
 
 ## 总结
-Google Skills 是谷歌官方的 Agent Skills 技能库，把 GCP 认证、架构与数据平台的实操能力封装成可安装技能包，26.5K Star 印证了大厂主导 Agent Skills 生态标准化的大趋势。
+Google Skills 是谷歌官方的 Agent Skills 技能库，把 GCP 认证、架构与数据平台的实操能力封装成可安装技能包，27.1K Star 印证了大厂主导 Agent Skills 生态标准化的大趋势。
 
 ---
 
 *数据来源：GitHub 仓库 (google/skills)，2026 年 12 月访问*
-*首次分析：见文件头部 | 最近更新：2026年12月22日*
+*首次分析：见文件头部 | 最近更新：2026年12月24日*
