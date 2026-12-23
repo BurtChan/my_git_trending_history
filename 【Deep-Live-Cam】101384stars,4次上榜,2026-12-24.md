@@ -5,7 +5,7 @@
 - **GitHub**: [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)
 - **官网**: [deeplivecam.net](https://deeplivecam.net/)
 - **语言**: Python
-- **Stars**: 100,809 | **Forks**: 14,750
+- **Stars**: 101,384 | **Forks**: 14,806
 - **许可证**: AGPL-3.0（GNU Affero General Public License v3.0）
 - **作者**: hacksider（基于 s0md3v 的原始代码）
 
@@ -222,7 +222,21 @@ python run.py \
 
 > Deep-Live-Cam 是**最流行的开源实时人脸替换工具**，100k+ Stars，用 Python 编写，仅需一张照片即可实现实时摄像头换脸和视频深度伪造，支持 NVIDIA / AMD / Apple Silicon 多种 GPU 加速，内置内容安全检查，是 AI 换脸领域入门和创作的事实标准工具。
 
+
+### 更新 3 — 2026 年 12 月 24 日（连续第三天在榜）
+
+连续第三天登上 GitHub Trending（第 4 次上榜），Star 总量在 10 万量级继续攀升，仍是 AI 换脸/deepfake 方向 Star 数最高的开源项目之一。
+
+- **Star 持续增长**：100,809 → 101,384（+575）
+- Forks 从 14,750 增至 14,806（+56），本地部署与二次创作需求稳定
+- 2.9 Ultimate（12 月 14 日发布）热度延续：额头融合、紧凑 Simple 视图与 NVIDIA 运行时 CUDA 13.2 对齐；代码库近十日无新增提交，本轮增长由既有版本传播驱动
+- 本次在榜单日新增 +858（trending 快照口径），API 口径净增 +575
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+| --- | --- | --- | --- |
+| 总 Stars | 100,809 | 101,384 | +575 |
+| 总 Forks | 14,750 | 14,806 | +56 |
 ---
 
 *数据来源：GitHub 仓库 (hacksider/Deep-Live-Cam)，2026 年 12 月访问*
-*首次分析：2026 年 4 月 10 日 | 最近更新：2026 年 12 月 23 日*
+*首次分析：2026 年 4 月 10 日 | 最近更新：2026 年 12 月 24 日*
