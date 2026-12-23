@@ -5,7 +5,7 @@
 - **GitHub**: [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)
 - **官网**: [deeplivecam.net](https://deeplivecam.net/)
 - **语言**: Python
-- **Stars**: 100,291 | **Forks**: 14,724
+- **Stars**: 100,809 | **Forks**: 14,750
 - **许可证**: AGPL-3.0（GNU Affero General Public License v3.0）
 - **作者**: hacksider（基于 s0md3v 的原始代码）
 
@@ -201,6 +201,22 @@ python run.py \
 3. 自 2023 年 9 月开源以来持续霸榜换脸赛道，本次回归印证长尾热度
 
 -
+---
+
+### 更新 2 — 2026 年 12 月 23 日（连续第二天在榜）
+
+连续第二天登上 GitHub Trending，Star 总量在 10 万量级继续攀升，仍是 AI 换脸/deepfake 方向 Star 数最高的开源项目之一。
+
+- **Star 持续增长**：100,291 → 100,809（+518）
+- Forks 从 14,724 增至 14,750（+26），本地部署与二次创作需求稳定
+- 近期更新：README 版本号升至 2.9，新增额头融合（forehead blending）与紧凑 Simple 视图，NVIDIA 运行时对齐 Ultimate Style CUDA 13.2
+- 本次在榜单日新增 +417
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+| --- | --- | --- | --- |
+| 总 Stars | 100,291 | 100,809 | +518 |
+| 总 Forks | 14,724 | 14,750 | +26 |
+
 
 ## 一句话总结
 
@@ -209,4 +225,4 @@ python run.py \
 ---
 
 *数据来源：GitHub 仓库 (hacksider/Deep-Live-Cam)，2026 年 12 月访问*
-*首次分析：2026 年 4 月 10 日 | 最近更新：2026 年 12 月 22 日*
+*首次分析：2026 年 4 月 10 日 | 最近更新：2026 年 12 月 23 日*
