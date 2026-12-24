@@ -13,7 +13,7 @@ prompts.chat 是由 Fatih Kadir Akın（f）维护的社区 Prompt 库，前身�
 
 项目如今已从「一个 README 列表」进化为完整的 Web 平台 + 生态：用户可以在 prompts.chat 网站上浏览、搜索、发现和收藏适用于 ChatGPT、Claude、Gemini、Llama、Mistral 等主流模型的 Prompt；支持组织级自托管（Docker Compose 一键部署，数据完全私有）；提供 MCP Server（远程 URL 或本地 npx 两种接入方式），可以把整个 Prompt 库作为工具接入任意支持 MCP 的 AI 客户端；还发布了配套电子书《The Art of ChatGPT Prompting》。
 
-仓库技术栈为 Next.js + Prisma + TypeScript 的全栈 Monorepo，Prompt 数据以 prompts.csv / PROMPTS.md 双格式维护，贡献者通过标准 PR 流程提交。今日新增 198 星（总量 168,681），作为运营三年多的「常青树」项目仍保持活跃社区输入。
+仓库技术栈为 Next.js + Prisma + TypeScript 的全栈 Monorepo，Prompt 数据以 prompts.csv / PROMPTS.md 双格式维护，贡献者通过标准 PR 流程提交。今日新增 146 星（总量 180,746），作为运营三年多的「常青树」项目仍保持活跃社区输入。
 
 ---
 
@@ -46,7 +46,7 @@ prompts.chat 是由 Fatih Kadir Akın（f）维护的社区 Prompt 库，前身�
 ## 项目亮点
 
 ### 常青树级社区资产
-三年多历史、167K+ Stars、21.6K Forks、8,100+ commits，是被学术引用和媒体引用最多的 Prompt 资源，几乎见证了整个 Prompt Engineering 学科的发展史。
+三年多历史、180K+ Stars、22.9K Forks、8,100+ commits，是被学术引用和媒体引用最多的 Prompt 资源，几乎见证了整个 Prompt Engineering 学科的发展史。
 
 ### 从列表到平台的演进
 多数 awesome-list 停留在 README 形态，prompts.chat 完成了产品化： searchable Web 平台、自托管、MCP 协议接入、Claude/Windsurf 插件适配，持续跟进 AI 工具生态的每个新标准。
@@ -73,9 +73,9 @@ Prompt 内容以 CC0 1.0 公共领域发布，无任何使用限制；代码 MIT
 
 | 指标 | 数值 |
 |------|------|
-| 总 Stars | 168,883 |
-| 总 Forks | 21,758 |
-| 今日新增 | 201 stars |
+| 总 Stars | 180,746 |
+| 总 Forks | 22,908 |
+| 今日新增 | 146 stars |
 | 提交数 | 8,165 |
 
 ---
@@ -105,5 +105,24 @@ prompts.chat 是 Prompt Engineering 领域的奠基级开源资产——从 Awes
 - CC0 开放许可 + MCP 接入构成核心护城河
 
 
-*数据来源：GitHub 仓库 (f/prompts.chat)，2026 年 9 月访问*
-*首次分析：见文件头部 | 最近更新：2026 年 9 月 4 日*
+---
+
+### 更新 2 — 2026 年 12 月 24 日（时隔约 4 个月再次登上 Trending）
+**更新原因**：Star 四个月增长 +11,863（168,883 → 180,746），常青树热度延续
+
+**最新动态**：自 9 月 4 日上次记录以来，prompts.chat 从 168,883 缓步增至 180,746（+11,863），作为运营三年多的常青树项目仍保持月度级更新。12/14 为模型兼容列表新增 MiniMax Flash 与 M4 选项（#1286）；12/11 密集落地三项：Next.js 升级到 16.5.1 修复 Google 字体构建失败（#1429）、引入 IronBee 验证与构建期 Sentry 开关（#1416）、All 视图新增 IronBee 卡片展示其四款产品（#1427）；12/09 起用 IronBee 验证 PR（含 fork）并加入赞助商列表（#1422）。
+
+**最新 Star 数据**：
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|------|----------|----------|------|
+| 总 Stars | 168,883 | 180,746 | +11,863 |
+| 总 Forks | 21,758 | 22,908 | +1,150 |
+
+**核心变化概要**：
+- Stars 168,883 → 180,746（+11,863），四个月稳步增长（API 口径）
+- 模型兼容列表新增 MiniMax Flash/M4；Next.js 16.5.1 修复字体构建
+- Forks 21,758 → 22,908（+1,150），PR 贡献引入 IronBee 验证流程
+
+*数据来源：GitHub 仓库 (f/prompts.chat)，2026 年 12 月访问*
+*首次分析：见文件头部 | 最近更新：2026 年 12 月 24 日*
