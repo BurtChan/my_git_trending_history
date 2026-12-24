@@ -10,7 +10,7 @@
 ## 项目概述
 Gemini DemoLab 是 Gemini 团队维护的官方 Skills 仓库，收录为设计和构建出色应用、Web 界面与交互式演示而打磨的 Agent Skills。Skills 是一种轻量开放的技术：在任务需要时向编码代理注入可复用的工艺知识、设计方向与工作流指导，而不必把所有内容塞进每一条 prompt。
 
-与 Anthropic 的 skills 生态遥相呼应，这是 Google 系对「Agent 技艺库」这一范式的正式回应——仓库创建于 2026 年 10 月，两个多月即积累 8,800+ Stars（今日 +550），反映出 Skills 正成为 AI 编码工具链的标准组件。所有 Skill 均经过团队实测并附盲评数据，这是它与社区拼凑型 skill 集合最大的差异。
+与 Anthropic 的 skills 生态遥相呼应，这是 Google 系对「Agent 技艺库」这一范式的正式回应——仓库创建于 2026 年 10 月，两个多月即积累 9,200+ Stars（今日 +344），反映出 Skills 正成为 AI 编码工具链的标准组件。所有 Skill 均经过团队实测并附盲评数据，这是它与社区拼凑型 skill 集合最大的差异。
 
 ---
 
@@ -63,12 +63,27 @@ nano-banana-parallax 是首个利用 Nano Banana 3 原生透明度的 Skill：�
 ## Star 数据
 | 指标 | 数值 |
 |------|------|
-| 总 Stars | 8,896 |
-| 总 Forks | 565 |
-| 今日新增 Stars | 550 |
-| Open Issues | 9 |
+| 总 Stars | 9,240 |
+| 总 Forks | 584 |
+| 今日新增 Stars | 344 |
+| Open Issues | 7 |
 | 语言 | JavaScript |
 | 创建时间 | 2026-10-20 |
+
+---
+
+## 📋 更新记录
+
+### 更新 1 — 2026 年 12 月 25 日（再次登上 Trending，第 2 次上榜）
+
+- 时隔一天再次登上 Trending（第 2 次上榜）：deep-research 技能修复多语言匹配并合并社区 PR（12 月 24 日合入），research-visuals 可视化技能（12 月 18 日）持续吸引关注
+- Google 官方 Skill 生态卡位效应显现，与 anthropics/skills、google/skills 共同构成「Agent 技艺库」第一梯队，盲评数据背书成为差异化卖点
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+| --- | --- | --- | --- |
+| 总 Stars | 8,896 | 9,240 | +344 |
+| 总 Forks | 565 | 584 | +19 |
+| Open Issues | 9 | 7 | −2 |
 
 ---
 
@@ -78,3 +93,4 @@ Gemini 团队官方出品的 Skills 生态卡位之作：把「教代理做事�
 ---
 
 *数据来源：GitHub 仓库 (google-gemini/demolab)，2026 年 12 月访问*
+*首次分析：2026 年 12 月 24 日 | 最近更新：2026 年 12 月 25 日*

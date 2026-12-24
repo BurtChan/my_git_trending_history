@@ -5,7 +5,7 @@
 - **GitHub**: [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)
 - **官网**: [deeplivecam.net](https://deeplivecam.net/)
 - **语言**: Python
-- **Stars**: 101,384 | **Forks**: 14,806
+- **Stars**: 101,791 | **Forks**: 14,834
 - **许可证**: AGPL-3.0（GNU Affero General Public License v3.0）
 - **作者**: hacksider（基于 s0md3v 的原始代码）
 
@@ -236,7 +236,21 @@ python run.py \
 | --- | --- | --- | --- |
 | 总 Stars | 100,809 | 101,384 | +575 |
 | 总 Forks | 14,750 | 14,806 | +56 |
+
+---
+
+### 更新 4 — 2026 年 12 月 25 日（连续第四天在榜）
+
+- 连续第四天在榜，Stars 站稳 101,000 上方继续上行；本轮增长主要由 2.9 Ultimate（12 月 14 日发布，新增 AlphaFace 256、异步换脸、DLSS 帧生成等）的传播惯性驱动，代码库近十日无新增提交
+- 榜单快照口径今日新增 +447，API 口径净增 +407
+- deepfake 伦理争议与媒体曝光持续带来自然流量，检测与溯源议题讨论度未减
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+| --- | --- | --- | --- |
+| 总 Stars | 101,384 | 101,791 | +407 |
+| 总 Forks | 14,806 | 14,834 | +28 |
+
 ---
 
 *数据来源：GitHub 仓库 (hacksider/Deep-Live-Cam)，2026 年 12 月访问*
-*首次分析：2026 年 4 月 10 日 | 最近更新：2026 年 12 月 24 日*
+*首次分析：2026 年 4 月 10 日 | 最近更新：2026 年 12 月 25 日*

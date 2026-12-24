@@ -10,7 +10,7 @@
 ## 项目概述
 Sandbox Runtime 是 Anthropic 为 Claude Code 开发的轻量沙箱工具，用于在操作系统层面对任意进程强制执行文件系统与网络限制，无需容器。它以 Beta 研究预览形式开源，目标是让整个生态都能构建「默认安全」的 Agent 系统。
 
-核心哲学是 secure-by-default：进程默认以最小权限启动，只显式打开需要的口子。作为 CLI 和库双形态提供，可沙箱化 Agent 行为、本地 MCP 服务器、bash 命令与任意进程。上榜当日 8,000+ Stars（今日 +429），Agent 安全基础设施正成为刚需赛道。
+核心哲学是 secure-by-default：进程默认以最小权限启动，只显式打开需要的口子。作为 CLI 和库双形态提供，可沙箱化 Agent 行为、本地 MCP 服务器、bash 命令与任意进程。上榜当日 8,000+ Stars（今日 +205），Agent 安全基础设施正成为刚需赛道。
 
 ---
 
@@ -64,12 +64,28 @@ Sandbox Runtime 是 Anthropic 为 Claude Code 开发的轻量沙箱工具，用�
 ## Star 数据
 | 指标 | 数值 |
 |------|------|
-| 总 Stars | 8,082 |
-| 总 Forks | 734 |
-| 今日新增 Stars | 429 |
-| Open Issues | 423 |
+| 总 Stars | 8,287 |
+| 总 Forks | 748 |
+| 今日新增 Stars | 205 |
+| Open Issues | 424 |
 | 语言 | TypeScript |
 | 创建时间 | 2025-10-20 |
+
+---
+
+## 📋 更新记录
+
+### 更新 1 — 2026 年 12 月 25 日（再次登上 Trending，第 2 次上榜）
+
+- 时隔一天再次登上 Trending（第 2 次上榜）：v0.0.84（12 月 18 日）新增 networkOnly macOS 限制档位与网络请求默认 allow/deny 规则
+- 12 月 23 日 srt-proxy 连续落地 --parent-proxy（上游代理链）与 --basic-credential-class（HTTP Basic 凭证分级），代理场景管控颗粒度持续细化
+- Agent 安全基础设施需求走强：Stars 8,082 → 8,287（+205），Open Issues 稳定在 424
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+| --- | --- | --- | --- |
+| 总 Stars | 8,082 | 8,287 | +205 |
+| 总 Forks | 734 | 748 | +14 |
+| Open Issues | 423 | 424 | +1 |
 
 ---
 
@@ -79,3 +95,4 @@ Anthropic 把 Claude Code 的 Agent 沙箱能力以研究预览形式开源：�
 ---
 
 *数据来源：GitHub 仓库 (anthropics/sandbox-runtime)，2026 年 12 月访问*
+*首次分析：2026 年 12 月 24 日 | 最近更新：2026 年 12 月 25 日*
