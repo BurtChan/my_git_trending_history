@@ -13,7 +13,7 @@
 
 生成目标覆盖 Python、JavaScript、TypeScript、Go、Java、C#、PHP、Ruby、C、PowerShell 十种语言，且产出的客户端是「带类型的」（typed），不是松散的请求脚本。RAE Desktop 版本演示了把 Airbnb 搜索页变成返回 18 条纽约房源（含价格与评分）的 Python 客户端，全程无需人工介入。
 
-项目深谙当前 AI 编码工作流的分发之道：一条 `npx skills add kalil0321/reverse-api-engineer` 即可让 Claude Code、Codex、Cursor、OpenCode 学会驱动 RAE CLI，Agent 自主完成「网站→客户端」的闭环。今日 +341 stars、累计 6.9K，是这个「AI + 爬虫工程」交叉细分里上升最快的工具。
+项目深谙当前 AI 编码工作流的分发之道：一条 `npx skills add kalil0321/reverse-api-engineer` 即可让 Claude Code、Codex、Cursor、OpenCode 学会驱动 RAE CLI，Agent 自主完成「网站→客户端」的闭环。今日 +1,492 stars、累计 11K，是这个「AI + 爬虫工程」交叉细分里上升最快的工具。
 
 ---
 
@@ -66,9 +66,9 @@ skill 分发 + Agent 模式让它成为「AI 编码代理的工具箱成员」�
 ## Star 数据
 | 指标 | 数值 |
 |------|------|
-| 总 Stars | 9,549 |
-| 总 Forks | 903 |
-| 今日新增 | +1,069 |
+| 总 Stars | 11,041 |
+| 总 Forks | 1,026 |
+| 今日新增 | +1,492 |
 
 ---
 
@@ -140,10 +140,33 @@ skill 分发 + Agent 模式让它成为「AI 编码代理的工具箱成员」�
 
 ---
 
+### 更新 4 — 2026 年 12 月 26 日（连续第 4 天在榜，第 5 次上榜）
+
+**更新原因**：项目连续第 4 天登上 GitHub Trending（第 5 次上榜），总 Stars 从 9,549 增至 11,041（+1,492，API 口径），Forks 从 903 增至 1,026（+123）。
+
+**最新动态**：
+
+- Claude Sonnet 5.6 成为默认 Claude 模型（#292），生成的客户端代码质量同步升级。
+- 反爬对抗增强：站点被拦时先尝试浏览器式客户端再调用（#293），捕获成功率提升。
+- 「--sandbox」接入 OpenCode SDK（#291）；手动模式可录制所有标签页，支持 rae 自带 Chrome 或用户 Chrome（#289）。
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|------|----------|----------|------|
+| 总 Stars | 9,549 | 11,041 | +1,492 |
+| 总 Forks | 903 | 1,026 | +123 |
+
+**核心变化概要**：
+
+- Star 9,549 → 11,041（+1,492），连续 4 天在榜且单日增量维持四位数
+- Sonnet 5.6 默认模型 + OpenCode SDK 沙箱，模型与安全双线升级
+- 多浏览器录制扩展捕获面，逆向流水线自动化程度加深
+
+---
+
 ## 总结
 RAE 用「HAR 捕获 + LLM 生成」把最烦人的网站对接工作压缩成一句话指令，十语言 typed client 输出加上编码 Agent skill 生态的原生集成，使它成为 AI 时代数据采集与集成工具的标杆样本。
 
 ---
 
 *数据来源：GitHub 仓库 (kalil0321/reverse-api-engineer)，2026 年 12 月访问*
-*首次分析：见文件头部 | 最近更新：2026 年 12 月 25 日*
+*首次分析：见文件头部 | 最近更新：2026 年 12 月 26 日*
