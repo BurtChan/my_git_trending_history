@@ -75,10 +75,10 @@ v1.0 引入 agent-approval-check 审批链，Agent 的高危操作可被拦截�
 
 | 指标 | 数值 |
 |------|------|
-| 总 Stars | 9,071 |
-| 总 Forks | 2,162 |
-| 今日新增 | +116 |
-| Open Issues | 805 |
+| 总 Stars | 10,839 |
+| 总 Forks | 2,406 |
+| 今日新增 | +251 |
+| Open Issues | 1,031 |
 
 ## 📋 更新记录
 
@@ -97,6 +97,22 @@ v1.0 引入 agent-approval-check 审批链，Agent 的高危操作可被拦截�
 - 持续日更版本：v1.0.232→v1.0.235 密集发布，Claude Code CLI 2.1.283 + Agent SDK 0.3.283
 - 集成测试 pin 到 claude-opus-5，保证 CI 环境行为一致性
 - 连续两日登上 Trending，重回增长轨道
+### 更新 2 — 2026年12月26日
+
+时隔约 3 个月再次上榜（第 3 次）。Stars 9,071 → 10,839（+1,768，API 口径），Forks 2,162 → 2,406（+244）。12 月上旬发布 v1.0.297/v1.0.298，其中 v1.0.298 新增 approvals policy（审批策略）能力，允许团队在 Action 层面统一管理 Claude 的操作审批；版本升级保持「Claude Code CLI 与 Agent SDK 同步 bump」惯例，12 月 24 日已至 2.1.358/0.3.358。
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|------|------|------|------|
+| 总 Stars | 9,071 | 10,839 | +1,768 |
+| 总 Forks | 2,162 | 2,406 | +244 |
+| 今日新增 | +116 | +251 | — |
+| Open Issues | 805 | 1,031 | +226 |
+
+**核心变化**：
+- v1.0.298 新增 approvals policy，团队级审批策略进入官方 Action
+- Claude Code CLI 2.1.358 + Agent SDK 0.3.358（12 月 24 日），同步升级节奏未断
+- Open Issues 1,031 个（API 口径，含 PR），社区活跃度持续
+
 ---
 
 ## 总结
@@ -105,5 +121,5 @@ Anthropic 官方把 Claude Code 装进 CI 的标准组件——@claude 一下就
 
 ---
 
-*数据来源：GitHub 仓库 (anthropics/claude-code-action)，2026 年 9 月 27 日访问*
-*首次分析：2026 年 9 月 26 日 | 最近更新：2026 年 9 月 27 日*
+*数据来源：GitHub 仓库 (anthropics/claude-code-action)，2026 年 12 月 26 日访问*
+*首次分析：2026 年 9 月 26 日 | 最近更新：2026 年 12 月 26 日*
