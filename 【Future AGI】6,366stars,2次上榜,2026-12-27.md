@@ -90,13 +90,30 @@ Apache-2.0 许可证，Docker 一键自托管；代码无需引入任何 tracing
 
 | 指标 | 数值 |
 |------|------|
-| GitHub Stars | 6,097 |
-| GitHub Forks | 790 |
+| GitHub Stars | 6,366 |
+| GitHub Forks | 795 |
 | 主要语言 | Python |
 | 许可证 | Apache-2.0 |
 | 创建时间 | 2026-04-23 |
-| 今日新增 Stars | 1,180 |
-| Open Issues | 1,109 |
+| 今日新增 Stars | 698 |
+| Open Issues | 1,133 |
+
+## 📋 更新记录
+
+### 更新 1 — 2026 年 12 月 27 日（再次登上 Trending，第 2 次上榜）
+
+再次登上 GitHub Trending，总 Star 数 6,097 → 6,366（+269）。本次在榜单日新增 +698（Trending 口径）。
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|------|----------|----------|------|
+| 总 Stars | 6,097 | 6,366 | +269 |
+| 总 Forks | 790 | 795 | +5 |
+
+**核心变化概要**：
+
+1. 12 月 25 日发布 v1.68.2，release-please 自动化发版流程运转正常
+2. 网关修复 Gemini 并行工具调用签名 ID 路由问题（#16006），两种签名形态均可正确识别
+3. 一周内多次 release，Tracing / Evals / Gateway 各模块持续打磨
 
 ---
 
@@ -107,3 +124,4 @@ Future AGI 把「Agent 自我改进」从口号做成了工程闭环：trace 全
 ---
 
 *数据来源：GitHub 仓库 (future-agi/future-agi)，2026 年 12 月访问*
+*首次分析：2026 年 12 月 | 最近更新：2026 年 12 月 27 日*

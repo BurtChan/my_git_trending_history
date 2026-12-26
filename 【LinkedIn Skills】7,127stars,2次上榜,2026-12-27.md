@@ -95,13 +95,30 @@ Hook Extractor 拆解任意爆款帖的 hook 公式生成填空模板；Post Aud
 
 | 指标 | 数值 |
 |------|------|
-| GitHub Stars | 6,886 |
-| GitHub Forks | 1,101 |
+| GitHub Stars | 7,127 |
+| GitHub Forks | 1,112 |
 | 主要语言 | Python |
 | 许可证 | MIT |
 | 创建时间 | 2026-04-14 |
-| 今日新增 Stars | 33 |
-| Open Issues | 11 |
+| 今日新增 Stars | 214 |
+| Open Issues | 12 |
+
+## 📋 更新记录
+
+### 更新 1 — 2026 年 12 月 27 日（再次登上 Trending，第 2 次上榜）
+
+再次登上 GitHub Trending，总 Star 数 6,886 → 7,127（+241）。本次在榜单日新增 +214（Trending 口径）。
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|------|----------|----------|------|
+| 总 Stars | 6,886 | 7,127 | +241 |
+| 总 Forks | 1,101 | 1,112 | +11 |
+
+**核心变化概要**：
+
+1. v1.1.33 发布：内容清洗（scrub）决定权交还作者本人，审批闸门更尊重用户意图
+2. 近期版本主线清晰：v1.1.32 让 engager-analytics 不再猜测 ICP、基准数据按公司粒度提供；v1.1.31 将规则覆盖到全部技能并保证 profile 更新不丢失
+3. 依赖维护正常（dependabot 持续合并 pyyaml 等升级），工程健康度良好
 
 ---
 
@@ -112,3 +129,4 @@ LinkedIn Skills 把「AI 代写营销内容」做成了带审批闸门、可学�
 ---
 
 *数据来源：GitHub 仓库 (sergebulaev/linkedin-skills)，2026 年 12 月访问*
+*首次分析：2026 年 12 月 | 最近更新：2026 年 12 月 27 日*
