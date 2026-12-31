@@ -215,6 +215,24 @@ npx @keygraph/shannon status
 - Star 累计 53,957，单日 +160，Forks +38
 - 仓库无新提交与版本发布，热度为社区关注自然延续
 - 插件目录上架与 BYOK 模型流量口径文档化等 v3.7.0 话题持续发酵
+### 更新 4 — 2026 年 12 月 31 日（时隔 16 天重回 Trending）
+
+**更新原因**：Shannon 在 12 月 15 日离榜后时隔 16 天重回 GitHub Trending，Star 从 53,957 增至 55,734（+1,777），Forks 6,589 → 6,584（−5，个别用户删除 fork 所致），Open Issues 当前 30。
+
+**最新动态**：12 月 30 日发布 v3.7.1 修复版：修复 setup 中 Sonnet 5 cyber declines 的识别问题并引导至 provider approval（#569）；worker 更新 playwright-cli 并修复容器问题（#570）；12 月 21 日起 CI 的 beta 版本号从 4.0.0 起跳，暗示 4.0 beta 线已启动。本轮回榜与 v3.7.1 发布节奏吻合，社区关注度随新版本恢复。
+
+**最新 Star 数据**：
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+|------|---------|---------|------|
+| 总 Stars | 53,957 | 55,734 | +1,777 |
+| 总 Forks | 6,589 | 6,584 | −5 |
+| Open Issues | — | 30 | — |
+
+**核心变化概要**：
+1. v3.7.1（12 月 30 日）修复 Sonnet 5 cyber declines 识别与 setup 引导
+2. playwright-cli 更新与容器问题修复，测试基建持续打磨
+3. CI beta 版本号自 4.0.0 起跳，4.0 线启动在即
 
 ---
 
@@ -234,4 +252,4 @@ npx @keygraph/shannon status
 ---
 
 *数据来源：GitHub 仓库 (KeygraphHQ/shannon)，2026 年 12 月访问*
-*首次分析：2026 年 4 月 | 最近更新：2026 年 12 月 15 日*
+*首次分析：2026 年 4 月 | 最近更新：2026 年 12 月 31 日*
