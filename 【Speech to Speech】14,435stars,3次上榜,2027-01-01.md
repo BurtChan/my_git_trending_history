@@ -84,8 +84,8 @@ Speech to Speech 是 Hugging Face 推出的低延迟、完全模块化的语音�
 
 | 指标 | 数值 |
 |------|------|
-| ⭐ Stars | 9,104 |
-| 🍴 Forks | 1,114 |
+| ⭐ Stars | 14,435 |
+| 🍴 Forks | 1,790 |
 | 📝 Commits | 640+ |
 | 📜 许可证 | Apache-2.0 |
 
@@ -114,6 +114,30 @@ Speech-to-Speech (S2S) 项目在 2026 年 7 月发布了 v0.2.11 版本，持续
 - 新增 Faster Whisper 和 Paraformer STT 选项
 - 支持 WebRTC 传输模式，提高实时通信质量
 - 已实际应用于数千台 Reachy Mini 机器人，验证生产级可用性
+
+### 更新 2 — 2027 年 1 月 1 日（时隔 5 个月再次登上 Trending，第 3 次上榜）
+
+**更新原因**：项目时隔 5 个月再次登上 GitHub Trending（第 3 次上榜），总 Stars 从 10,173 增长至 14,435（+4,262）
+
+**最新动态**：
+
+v1.1.0（2026 年 10 月 24 日）带来多项重大能力：Phonon 本地 CPU 流式 TTS——通过 Rust 后端 ptts 运行时运行 Gradium Phonon，无需 PyTorch，以 16 kHz 流式输出并支持打断；新增说话人分离（diarization）、更多 VAD 后端、按会话语言选择、turn-latency 延迟报告与 YAML 配置。
+
+12 月持续合入部署稳健性修复：Silero VAD 在无 torchscript 环境下改用 ONNX 加载；关闭时跳过迟到输入、避免阻塞已满的处理器队列；ZeroGPU 思考标志与租约清理修复。
+
+| 指标 | 上次记录 | 最新数据 | 变化 |
+| --- | --- | --- | --- |
+| 总 Stars | 10,173 | 14,435 | +4,262 |
+| 总 Forks | 1,245 | 1,790 | +545 |
+| 今日新增 Stars | — | 258 | — |
+
+**核心变化概要**：
+
+- v1.1.0 补齐本地 CPU 语音管线（Phonon/ptts），零 GPU 也能流式对话
+- Silero VAD ONNX 化与 ZeroGPU 修复增强部署稳健性
+- 时隔 5 个月 Stars 10,173 → 14,435（+4,262），语音 Agent 管道生态位稳固
+
+---
 
 ## 总结
 
@@ -165,6 +189,9 @@ Speech to Speech 是 Hugging Face 在语音 AI 领域的重要开源贡献，提
 
 ### 趋势分析
 
-Speech-to-Speech 在短短两天内从 9,104 增长至 10,136 Stars（+1,032），增速在语音 AI 开源项目中名列前茅。项目凭借「零外部 API 依赖即可运行」的本地化优势和 OpenAI Realtime 兼容的标准接口，正在成为语音 Agent 领域的事实标准管道。随着 Qwen3-TTS 等新一代开源 TTS 模型的成熟，该项目的生态壁垒持续加深。
+Speech-to-Speech 在短短两天内从 10,173 增长至 14,435 Stars（+4,262），增速在语音 AI 开源项目中名列前茅。项目凭借「零外部 API 依赖即可运行」的本地化优势和 OpenAI Realtime 兼容的标准接口，正在成为语音 Agent 领域的事实标准管道。随着 Qwen3-TTS 等新一代开源 TTS 模型的成熟，该项目的生态壁垒持续加深。
 
 ---
+*数据来源：GitHub 仓库 (huggingface/speech-to-speech)，2027 年 1 月访问*
+
+*首次分析：见文件头部 | 最近更新：2027 年 1 月 1 日*
